@@ -34,6 +34,7 @@
 <style>
 :root{--linho:#F6F1E8;--branco:#FFFFFF;--grafite:#22261F;--mut:#5C6157;--salvia:#2F4A3F;--salvia-esc:#243A31;--ouro:#8A6A33;--linha:#E4DCCD}
 *{box-sizing:border-box}
+[hidden]{display:none!important}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--linho);color:var(--grafite);font:16px/1.6 'Plus Jakarta Sans',-apple-system,BlinkMacSystemFont,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 img{display:block;max-width:100%;height:auto}
@@ -79,6 +80,9 @@ h2{font-size:clamp(28px,7.5vw,40px);margin-bottom:16px}
 .obra figcaption b{display:block;font-size:15px}
 .dica{font-size:13px;color:var(--mut);margin:8px 0 0}
 
+.temas-t{margin:0 0 8px;font-size:14px;color:var(--mut)}
+.temas{list-style:none;padding:0;margin:0 0 16px;display:flex;flex-wrap:wrap;gap:8px}
+.temas li{background:var(--branco);border:1px solid var(--linha);border-radius:20px;padding:5px 12px;font-size:14px;font-weight:600}
 .avals{display:grid;gap:12px}
 .aval{background:var(--branco);border:1px solid var(--linha);border-radius:18px;padding:16px 18px;margin:0}
 .aval p{margin:6px 0 8px;font-size:16px}
@@ -94,6 +98,7 @@ h2{font-size:clamp(28px,7.5vw,40px);margin-bottom:16px}
 .fim{margin:52px 0 0;padding:36px 0 40px;background:var(--salvia);color:#F6F1E8}
 .fim h2{color:#fff}.fim h2 em{color:#D9BF8C}
 .fim p{margin:0 0 20px;color:#DDE3DC}
+.fim .garantia{font-size:14px;color:#C9D2C9;margin-top:-8px}
 .fim .btn{background:#F6F1E8;color:var(--salvia);box-shadow:none}
 .fim .btn-nota{color:#C9D2C9}
 .fim .btn-nota a{color:#fff;display:block;margin-top:6px}
@@ -107,10 +112,10 @@ h2{font-size:clamp(28px,7.5vw,40px);margin-bottom:16px}
 <body>
 
 <header class="topo">
-  <a class="marca" href="/" aria-label="ShineCortinas, página inicial">
+  <div class="marca">
     <img src="/logo-shine.avif" alt="" width="40" height="40">
     <span>SHINECORTINAS<small>Ateliê sob medida desde 2009</small></span>
-  </a>
+  </div>
 </header>
 
 <main>
@@ -120,7 +125,7 @@ h2{font-size:clamp(28px,7.5vw,40px);margin-bottom:16px}
 
   <section class="box hero-txt" id="inicio">
     <p class="local">VOLTA REDONDA E BARRA MANSA</p>
-    <h1>A cortina certa <em>termina a sua sala.</em></h1>
+    <h1>Cortinas sob medida <em>que terminam a sua sala.</em></h1>
     <p class="sub">Cortinas e persianas sob medida, com o mostruário levado até a sua casa.</p>
     <p class="nota"><span class="estrelas" aria-hidden="true">★★★★★</span><span><b>4,9 no Google</b> · 297 avaliações</span></p>
     <a class="btn js-wa" href="https://wa.me/5524993298763?text=Oi%21%20Vi%20a%20Shine%20no%20Instagram%20e%20queria%20ideias%20de%20cortina%20para%20a%20minha%20casa." data-origem="topo">
@@ -162,10 +167,12 @@ h2{font-size:clamp(28px,7.5vw,40px);margin-bottom:16px}
 
   <section class="box secao" id="avaliacoes">
     <h2>4,9 no Google, <em>297 avaliações</em></h2>
+    <p class="temas-t">O que os clientes mais elogiam:</p>
+    <ul class="temas"><li>Atendimento</li><li>Qualidade</li><li>Ficou linda</li><li>Equipe educada</li><li>No prazo</li></ul>
     <div class="avals">
       <blockquote class="aval"><span class="estrelas" aria-label="5 estrelas">★★★★★</span><p>“As cortinas são lindas e deram sofisticação e aconchego ao meu lar.”</p><cite>Nathalia, no Google</cite></blockquote>
       <blockquote class="aval"><span class="estrelas" aria-label="5 estrelas">★★★★★</span><p>“Vieram até minha casa com o mostruário, mediram tudo e indicaram o melhor produto para o caso.”</p><cite>Maria, no Google</cite></blockquote>
-      <blockquote class="aval"><span class="estrelas" aria-label="5 estrelas">★★★★★</span><p>“Minha cortina ficou linda, deu um outro aspecto ao ambiente.”</p><cite>Marcella, no Google</cite></blockquote>
+      <blockquote class="aval"><span class="estrelas" aria-label="5 estrelas">★★★★★</span><p>“Amei minhas cortinas! Atendimento maravilhoso e cumpriu todos os prazos!”</p><cite>Juliana, no Google</cite></blockquote>
     </div>
   </section>
 
@@ -185,6 +192,7 @@ h2{font-size:clamp(28px,7.5vw,40px);margin-bottom:16px}
     <div class="box">
       <h2>Vamos pensar <em>a sua sala?</em></h2>
       <p>Mande uma mensagem. Se quiser, envie uma foto da janela.</p>
+      <p class="garantia">Garantia de 1 ano, até 5 anos nos motorizados, e a comodidade de parcelar em até 12x.</p>
       <a class="btn js-wa" href="https://wa.me/5524993298763?text=Oi%21%20Vi%20a%20Shine%20no%20Instagram%20e%20queria%20ideias%20de%20cortina%20para%20a%20minha%20casa." data-origem="final">Chamar no WhatsApp</a>
       <p class="btn-nota">(24) 99329-8763 · seg a sex, 8h às 17h <a id="wa-alt" href="https://wa.me/5524993298763?text=Oi%21%20Vi%20a%20Shine%20no%20Instagram%20e%20queria%20ideias%20de%20cortina%20para%20a%20minha%20casa." hidden>abrir pelo navegador</a></p>
       <p class="rodape">ShineCortinas · Volta Redonda, RJ · desde 2009</p>
