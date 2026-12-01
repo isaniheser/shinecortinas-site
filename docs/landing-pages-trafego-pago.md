@@ -60,6 +60,11 @@ Armadilhas reais deste repo — todas já custaram tempo antes:
 7. **Rodar `./build.sh` e conferir** que a contagem de URLs do sitemap **não
    mudou**. Se subiu, a landing vazou para o índice.
 
+## Landings atuais
+
+- `/lp/anuncio-d/` ("Ferir e Curar"): conteúdo educativo, vídeos e CTA único no fim.
+- `/lp/decoracao/` (dez/2026, anúncio Meta "Plano Decoração"): enxuta, topo tipo app, paleta própria "linho e verde-sálvia" escolhida pelo Isani. A mensagem do WhatsApp **não** leva a etiqueta `[anúncio: ...]`; a origem vai só nos eventos `ViewContent` e `Contact`.
+
 ## Rastreamento
 
 Regra do projeto (`CLAUDE.md`): **nenhuma tag de GA4/Meta Pixel inline no HTML**.
