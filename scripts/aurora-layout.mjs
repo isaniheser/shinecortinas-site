@@ -1,6 +1,6 @@
 // Moldura mobile-first unificada da ShineCortinas (mesma identidade em vidro escuro da Home,
 // barra flutuante inferior de 5 atalhos e gavetas rápidas do Consultor Isani e Menu Completo).
-export const AURORA_V = '7';
+export const AURORA_V = '8';
 export const AURORA_CSS = `<link rel="stylesheet" href="/assets/shine-aurora.css?v=${AURORA_V}">`;
 
 const WA_MENU =
@@ -42,8 +42,9 @@ export function auroraHeader(currentPath = '') {
         <a href="/portfolio/#selection-bar" class="sa-saved-pill is-zero" data-header-saved>
           <span>♡</span> <span data-saved-short>0 salvas</span>
         </a>
+        <button type="button" class="sa-menu-btn" data-open-menu aria-label="Abrir menu do site">Menu</button>
         <a class="sa-gold-btn" data-wa="header" href="${WA_MENU}" target="_blank" rel="noopener noreferrer">
-          <span class="sa-hide-mob">Receber </span>Ateliê em Casa →
+          <span class="sa-hide-mob">Falar no </span>WhatsApp
         </a>
       </div>
     </div>

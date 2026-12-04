@@ -529,17 +529,18 @@ ${JSON.stringify(schemaJson, null, 2)}
           </div>
         </a>
         <nav class="d-nav" aria-label="Navegação principal">
-          <a href="#diagnostico-isani">Consultor Isani</a>
-          <a href="#portfolio">Acervo</a>
+          <a href="#portfolio">Obras</a>
           <a href="/cortinas/">Cortinas</a>
           <a href="/persianas/">Persianas</a>
-          <a href="#blog">Blog e Guias</a>
+          <a href="#avaliacoes">Avaliações</a>
+          <a href="#consultoria">Como funciona</a>
           <a href="#faq">Dúvidas</a>
         </nav>
         <div class="d-header__cta">
           <a href="#selection-bar" class="d-saved-badge" id="header-saved-pill">
             <span>♡</span> <span id="header-saved-count">0 salvas</span>
           </a>
+          <button type="button" class="d-menu-btn" onclick="openMenuSheet()" aria-label="Abrir menu do site">Menu</button>
           <a class="d-gold-btn" data-wa="header" data-wa-custom="1" href="https://wa.me/5524993298763?text=Ol%C3%A1%2C%20vim%20do%20site%20da%20Shine%20e%20quero%20agendar%20minha%20consultoria%20gratuita." target="_blank" rel="noopener">
             <span class="d-hide-mob">Falar no </span>WhatsApp
           </a>
@@ -581,176 +582,7 @@ ${JSON.stringify(schemaJson, null, 2)}
         </div>
       </section>
 
-      <!-- FAIXA DE OBRAS POR CIDADE (8 STORIES REAIS COM POSTERS AVIF DEDICADOS) -->
-      <section class="d-cities-strip" id="obras-reais" aria-label="Obras Reais em Vídeo por Cidade no Sul Fluminense">
-        <div class="d-cities-wrap">
-          <div class="d-cities-head">
-            <div>
-              <span class="d-cities-kicker">Obras Reais Filmadas no Sul Fluminense</span>
-              <strong>Toque na cidade para assistir ao vídeo da instalação:</strong>
-            </div>
-            <a href="/videos/" class="d-strip-all-link">Ver todos os vídeos (8) ↗</a>
-          </div>
-
-          <div class="d-cities-grid">
-${VIDEO_STORIES.map(
-  (s) => `            <div class="d-city-story">
-              <button type="button" class="d-city-card" onclick="openVideoModal('${esc(s.title)}', '${s.videoId}', '${esc(s.wa)}', '${s.pageUrl}')">
-                <div class="d-city-thumb">
-                  <img src="${s.poster}" alt="${esc(s.alt)}" width="240" height="427" loading="lazy" decoding="async">
-                  <div class="d-city-play">▶</div>
-                </div>
-                <div class="d-city-meta">
-                  <strong>${esc(s.city)}</strong>
-                  <small>${esc(s.sub)}</small>
-                </div>
-              </button>
-              <a href="${s.pageUrl}" class="d-city-page-link" aria-label="Ver ficha da obra: ${esc(s.title)}">Ver ficha da obra ↗</a>
-            </div>`
-).join('\n')}
-          </div>
-        </div>
-      </section>
-
-      <!-- CONSULTOR DO ISANI (7 AMBIENTES COM COZINHA E BANHEIRO SEPARADOS + RESUMO INDEXÁVEL) -->
-      <section class="d-isani-diag-sec" id="diagnostico-isani">
-        <div class="d-container">
-          <p class="d-kicker">Simulador por Ambiente · Desde ${FOUNDED_YEAR}</p>
-          <h2 class="d-h2">O que o Isani indicaria para o <em>seu ambiente hoje?</em></h2>
-
-          <div class="d-isani-unified-card">
-            <div class="d-isani-controls">
-              <span class="d-step-title">1. Toque no seu ambiente (veja a recomendação mudar logo abaixo):</span>
-              <div class="d-room-grid">
-                <button type="button" class="d-app-choice is-active" id="diag-r-estar" onclick="setIsaniDiag('room', 'estar')">🛋️ Sala</button>
-                <button type="button" class="d-app-choice" id="diag-r-tv" onclick="setIsaniDiag('room', 'tv')">📺 Sala TV</button>
-                <button type="button" class="d-app-choice" id="diag-r-quarto" onclick="setIsaniDiag('room', 'quarto')">🌙 Quarto</button>
-                <button type="button" class="d-app-choice" id="diag-r-varanda" onclick="setIsaniDiag('room', 'varanda')">☀️ Varanda</button>
-                <button type="button" class="d-app-choice" id="diag-r-office" onclick="setIsaniDiag('room', 'office')">💻 Escritório</button>
-                <button type="button" class="d-app-choice" id="diag-r-cozinha" onclick="setIsaniDiag('room', 'cozinha')">🍽️ Cozinha</button>
-                <button type="button" class="d-app-choice" id="diag-r-banheiro" onclick="setIsaniDiag('room', 'banheiro')">🚿 Banheiro</button>
-              </div>
-
-              <span class="d-step-title">2. Como é o topo da sua janela?</span>
-              <div class="d-vao-grid">
-                <button type="button" class="d-app-choice is-active" id="diag-v-cortineiro" onclick="setIsaniDiag('vao', 'cortineiro')">Com Gesso</button>
-                <button type="button" class="d-app-choice" id="diag-v-semgesso" onclick="setIsaniDiag('vao', 'semgesso')">Sem Gesso</button>
-                <button type="button" class="d-app-choice" id="diag-v-duplo" onclick="setIsaniDiag('vao', 'duplo')">Pé-Direito Duplo</button>
-              </div>
-            </div>
-
-            <div class="d-isani-verdict" id="isani-verdict-box" aria-live="polite">
-              <div class="d-verdict-status" id="isani-diag-badge">✓ Indicação para: Sala de Estar · Com Gesso</div>
-              <div class="d-isani-head">
-                <div class="d-verdict-visual">
-                  <img class="d-verdict-room-img" id="isani-diag-img" src="/cortina-sob-medida.avif" alt="Referência do ambiente selecionado para diagnóstico" width="140" height="140" loading="lazy" decoding="async">
-                  <img class="d-verdict-avatar" src="/ceo-shine.avif" alt="Isani Oliveira Fundador da ShineCortinas" width="64" height="64" loading="lazy" decoding="async">
-                </div>
-                <div>
-                  <h3 id="isani-diag-title">Cortina Wave em Tecido Encorpado</h3>
-                  <span>Parecer de Isani Oliveira · Fundador da Shine</span>
-                </div>
-              </div>
-
-              <p class="d-isani-quote" id="isani-diag-p1">
-                "Na sala de estar, a cortina precisa conversar com o sofá e o tapete. Indico tecido encorpado com toque de linho (acima de 170 g/m² e até 10% de linho na composição) que desce pesado e alinhado, sem amarrotar."
-              </p>
-
-              <div class="d-isani-techbox">
-                <strong id="isani-diag-vao-label">No seu cortineiro:</strong>
-                <span id="isani-diag-vao-text">Pedimos vão livre mínimo de 15 × 15 cm no gesso para a onda correr livre (18 a 20 cm para trilho duplo), com acabamento a 1 cm do piso e bainha dupla nos tecidos leves.</span>
-              </div>
-
-              <a id="isani-diag-wa" class="d-gold-btn" data-wa="consultor" data-wa-custom="1" style="width: 100%;" href="https://wa.me/5524993298763?text=Ol%C3%A1%21%20Vi%20a%20indica%C3%A7%C3%A3o%20do%20Isani%20no%20site%20para%20Sala%20de%20Estar%20%28Com%20Gesso%3A%20Cortina%20Wave%20em%20Tecido%20Encorpado%29%20e%20quero%20agendar%20minha%20consultoria%20gratuita%20em%20casa." target="_blank" rel="noopener">
-                💬 Ver Amostras Dessa Solução em Casa →
-              </a>
-              <div style="margin-top: 10px; text-align: center;">
-                <a id="isani-diag-page-link" href="/cortina-wave/" style="color: var(--gold-light); font-size: 12.5px; font-weight: 600; text-decoration: underline; text-underline-offset: 3px;">Ver detalhes técnicos sobre Cortina Prega Wave →</a>
-              </div>
-            </div>
-          </div>
-
-          <details class="d-isani-seo-summary">
-            <summary>📋 Ver quadro técnico completo de recomendações por ambiente e medidas de obra</summary>
-            <div class="d-isani-seo-summary__body">
-              <p><strong>• Sala de Estar:</strong> Cortina Prega Wave, Prega Fêmea, Prega Macho ou Franzida em tecido encorpado com gramatura acima de 170 g/m² (toque de linho com até 10% de linho ou 100% poliéster que imita linho, ou tecido peletizado sedoso). Acabamento a 1 cm do piso e bainha dupla nos tecidos leves.</p>
-              <p><strong>• Sala de TV e Suítes:</strong> Cortina de tecido na frente com forro Blackout 100% (reduz de 5 a 6 °C na temperatura do ambiente e veda a luz mesmo em tecidos claros como branco ou areia) ou Blackout 70% (semi blackout para penumbra). Opção de transpasse central de 15 cm quando solicitado.</p>
-              <p><strong>• Varanda Gourmet e Sacada:</strong> Persiana Rolô em Tela Solar (Screen) ou Pinpoint com fibra de vidro, que filtra os raios UV e reduz o calor em até cerca de 11 °C mantendo a vista externa.</p>
-              <p><strong>• Escritório e Home Office:</strong> Persiana Horizontal de Madeira 50 mm, Persiana Romana ou Double Vision para controle preciso de reflexo nas telas.</p>
-              <p><strong>• Cozinha vs. Banheiro:</strong> Na cozinha indicamos Persiana Rolô Tela Solar 5% ou Horizontal de Alumínio (50 mm ou 16 mm). No banheiro (área com vapor e umidade) indicamos Persiana Rolô ou Horizontal de Alumínio de 16 mm, materiais laváveis que secam rápido e são fáceis de higienizar.</p>
-              <p><strong>• Cortineiro de Gesso, Tubo Suíço e Motorização:</strong> Cortineiro mínimo de 15 × 15 cm (18 a 20 cm para cortina dupla e 11 cm de distância entre trilhos caso o forro traseiro também seja Wave). Sem gesso em vãos acima de 2,00 m utilizamos Tubo Suíço para a cortina correr sem travar no suporte central. Na motorização, o trilho de cortina de tecido permite abertura manual na falta de luz e acionamento por leve toque, enquanto nas persianas motorizadas Rolô, Romana e Horizontal o freio do motor trava a abertura manual (exceto Painel e Vertical).</p>
-            </div>
-          </details>
-        </div>
-      </section>
-
 ${renderBentoSection({ isPortfolioPage: false })}
-
-      <!-- COMPARADOR TÉCNICO -->
-      <section class="d-neuro-contrast" id="comparador">
-        <div class="d-container">
-          <p class="d-kicker">A diferença está no acabamento</p>
-          <h2 class="d-h2">Cortina pronta de prateleira <em>versus</em> Alfaiataria Shine</h2>
-
-          <div class="d-vs-grid">
-            <div class="d-vs-box d-vs-box--bad">
-              <span class="d-vs-label">✕ Cortina Pronta / Internet</span>
-              <h3>O improviso que compromete a sala</h3>
-              <ul class="d-vs-list">
-                <li><span>✕</span> <div><b>Tecido fino e sem caimento:</b> fica armado nas pontas, amarrota com facilidade e não conversa com o ambiente.</div></li>
-                <li><span>✕</span> <div><b>Fresta de sol no meio:</b> as bandas ficam curtas nas laterais e deixam vazar claridade na cama ou na TV.</div></li>
-                <li><span>✕</span> <div><b>Varão que trava no meio:</b> acima de 2,00 metros, o suporte central impede a cortina de correr inteira.</div></li>
-              </ul>
-            </div>
-
-            <div class="d-vs-box d-vs-box--good">
-              <span class="d-vs-label">✦ Padrão ShineCortinas</span>
-              <h3>Feita sob medida para a sua parede</h3>
-              <ul class="d-vs-list">
-                <li><span>✦</span> <div><b>Caimento encorpado do teto ao piso:</b> tecidos acima de 170 g/m² medidos a laser a 1 cm do chão, com bainha dupla nos tecidos leves.</div></li>
-                <li><span>✦</span> <div><b>Acabamento e vedação pensados:</b> opção de transpasse central de 15 cm quando solicitado e pontas laterais fixadas.</div></li>
-                <li><span>✦</span> <div><b>Tubo suíço onde não há gesso:</b> em vãos acima de 2,00 m sem cortineiro, a cortina desliza livre de ponta a ponta sem agarrar no suporte.</div></li>
-              </ul>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- CONSULTORIA PRESENCIAL COM ISANI -->
-      <section class="d-consultoria-sec" id="consultoria">
-        <div class="d-consult-grid">
-          <div class="d-consult-photo">
-            <img src="/isani-consultoria-800.avif" srcset="/isani-consultoria-800.avif 800w, /isani-consultoria.avif 1108w" sizes="(max-width: 960px) 100vw, 42vw" alt="Isani Oliveira em consultoria presencial no Sul Fluminense" width="800" height="840" loading="lazy" decoding="async">
-          </div>
-          <div>
-            <p class="d-kicker">Atendimento 100% em Domicílio · Sul Fluminense</p>
-            <h2 class="d-h2">Você não precisa sair de casa <em>nem imaginar como vai ficar.</em></h2>
-            <p class="d-sub">Desde ${FOUNDED_YEAR} em Volta Redonda, levamos o ateliê até você em 15 cidades da região com equipe 100% própria:</p>
-
-            <div class="d-step-cards">
-              <div class="d-step-card">
-                <strong>1. Mostruário na luz real da sua janela</strong>
-                <p>Você toca nos tecidos, forros e telas solares ao lado do seu sofá e do seu tapete.</p>
-              </div>
-              <div class="d-step-card">
-                <strong>2. Medição a laser e projeto sob medida</strong>
-                <p>Avaliamos cortineiro, recuos e pontos de fixação antes da confecção no nosso ateliê.</p>
-              </div>
-              <div class="d-step-card">
-                <strong>3. Instalação com equipe própria e garantia</strong>
-                <p>Instaladores próprios da Shine, parcelamento em até 12x e garantia de 1 ano para não motorizados e até 5 anos nos motorizados.</p>
-              </div>
-            </div>
-
-            <a class="d-gold-btn" data-wa="consultoria" data-wa-custom="1" href="https://wa.me/5524993298763?text=Ol%C3%A1%2C%20vim%20do%20site%20da%20Shine%20e%20quero%20agendar%20minha%20consultoria%20gratuita%20em%20casa." target="_blank" rel="noopener">
-              Agendar Minha Consultoria Gratuita em Casa →
-            </a>
-            <p style="margin-top: 12px; font-size: 12.5px; color: var(--muted);">
-              Conheça também: <a href="/metodo/" style="color: var(--ink); font-weight: 700;">Como funciona a visita ↗</a> · <a href="/sobre/" style="color: var(--ink); font-weight: 700;">Nossa história desde ${FOUNDED_YEAR} ↗</a>
-            </p>
-          </div>
-        </div>
-      </section>
 
       <!-- PROVA SOCIAL OFICIAL DO GOOGLE (5 AVALIAÇÕES INTEGRAIS) -->
       <section class="d-reviews-sec" id="avaliacoes">
@@ -782,7 +614,7 @@ ${renderBentoSection({ isPortfolioPage: false })}
                 <span>Deslizar relatos</span>
                 <span>→</span>
               </button>
-              <a href="#obras-reais" class="d-g-verify-link"><span>✓ 297 Avaliações Reais · Ver Obras Entregues</span><span>↓</span></a>
+              <a href="#portfolio" class="d-g-verify-link"><span>Ver obras entregues</span><span>↑</span></a>
             </div>
           </div>
 
@@ -812,87 +644,74 @@ ${REVIEWS.map(
         </div>
       </section>
 
-      <!-- BLOG & GUIAS DO ISANI (RESUMO EM GAVETA RÁPIDA + LINKS REAIS PARA OS ARTIGOS) -->
-      <section class="d-blog-sec" id="blog">
+      <!-- CONSULTORIA PRESENCIAL COM ISANI -->
+      <section class="d-consultoria-sec" id="consultoria">
+        <div class="d-consult-grid">
+          <div class="d-consult-photo">
+            <img src="/isani-consultoria-800.avif" srcset="/isani-consultoria-800.avif 800w, /isani-consultoria.avif 1108w" sizes="(max-width: 960px) 100vw, 42vw" alt="Isani Oliveira em consultoria presencial no Sul Fluminense" width="800" height="840" loading="lazy" decoding="async">
+          </div>
+          <div>
+            <p class="d-kicker">Atendimento 100% em Domicílio · Sul Fluminense</p>
+            <h2 class="d-h2">Você não precisa sair de casa <em>nem imaginar como vai ficar.</em></h2>
+            <p class="d-sub">Desde ${FOUNDED_YEAR} em Volta Redonda, levamos o ateliê até você em 15 cidades da região com equipe 100% própria:</p>
+
+            <div class="d-step-cards">
+              <div class="d-step-card">
+                <strong>1. Mostruário na luz real da sua janela</strong>
+                <p>Você toca nos tecidos, forros e telas solares ao lado do seu sofá e do seu tapete.</p>
+              </div>
+              <div class="d-step-card">
+                <strong>2. Medição a laser e projeto sob medida</strong>
+                <p>Avaliamos cortineiro, recuos e pontos de fixação antes da confecção no nosso ateliê.</p>
+              </div>
+              <div class="d-step-card">
+                <strong>3. Instalação com equipe própria e garantia</strong>
+                <p>Instaladores próprios da Shine, parcelamento em até 12x e garantia de 1 ano para não motorizados e até 5 anos nos motorizados.</p>
+              </div>
+            </div>
+
+            <a class="d-gold-btn" data-wa="consultoria" data-wa-custom="1" href="https://wa.me/5524993298763?text=Ol%C3%A1%2C%20vim%20do%20site%20da%20Shine%20e%20quero%20agendar%20minha%20consultoria%20gratuita%20em%20casa." target="_blank" rel="noopener">
+              Agendar consultoria gratuita
+            </a>
+            <p style="margin-top: 12px; font-size: 12.5px; color: var(--muted);">
+              Conheça também: <a href="/metodo/" style="color: var(--ink); font-weight: 700;">Como funciona a visita ↗</a> · <a href="/sobre/" style="color: var(--ink); font-weight: 700;">Nossa história desde ${FOUNDED_YEAR} ↗</a>
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- GUIAS DO ISANI (dez/2026: lista curta de links; o quadro técnico indexável continua aqui) -->
+      <section class="d-blog-sec d-guides-lite" id="blog">
         <div class="d-container">
           <div class="d-sec-header">
-            <p class="d-kicker">Antes de Escolher · Guias do Isani</p>
-            <h2 class="d-h2">Dúvidas antes de decidir? <em>Leia os guias práticos.</em></h2>
-            <p class="d-sub">Abra o resumo rápido aqui mesmo na página ou acesse o artigo completo:</p>
+            <h2 class="d-h2">Guias para decidir com calma</h2>
+            <p class="d-sub">Respostas curtas do Isani para as dúvidas mais comuns antes da visita.</p>
           </div>
-
-          <div class="d-blog-editorial">
-            <article class="d-blog-featured">
-              <div class="d-blog-featured__media" role="button" tabindex="0" onclick="openArticleSheet('cortineiro')">
-                <img src="/cortina-sob-medida.avif" alt="Cortineiro de gesso com Cortina Wave sob medida" width="600" height="400" loading="lazy" decoding="async">
-                <span class="d-blog-featured__badge">✦ Guia Mais Lido · 2 min</span>
-              </div>
-              <div class="d-blog-featured__body">
-                <div>
-                  <div class="d-blog-row__meta">
-                    <span>Guia de Obra · Gesso e Proporção</span>
-                  </div>
-                  <h3><a href="/blog/altura-ideal-da-cortina/" style="color:inherit;text-decoration:none;">Qual a medida ideal do cortineiro de gesso e a altura da cortina?</a></h3>
-                  <p>Descubra a profundidade e a altura interna exatas (15 × 15 cm) para a onda correr livre sem encostar na janela ou no ar-condicionado.</p>
-                </div>
-                <div class="d-blog-card-actions">
-                  <button type="button" class="d-blog-quick-btn" onclick="openArticleSheet('cortineiro')">⚡ Ler resumo rápido aqui</button>
-                  <a href="/blog/altura-ideal-da-cortina/" class="d-blog-full-link">Artigo completo ↗</a>
-                </div>
-              </div>
-            </article>
-
-            <div class="d-blog-list">
-              <article class="d-blog-row">
-                <div class="d-blog-row__thumb" role="button" tabindex="0" aria-label="Ler resumo: Tela Solar, Blackout 100% ou Toque de Linho" onclick="openArticleSheet('telasolar')">
-                  <img src="/tela-solar-sq.avif" alt="Comparativo Tela Solar, Blackout e Forros" width="120" height="120" loading="lazy" decoding="async">
-                </div>
-                <div class="d-blog-row__info">
-                  <div class="d-blog-row__meta">
-                    <span>Comparativo · ⏱ 3 min</span>
-                  </div>
-                  <h4><a href="/blog/tipos-de-forro-para-cortina/">Tela Solar, Blackout 100% ou Toque de Linho com Forro: qual usar?</a></h4>
-                  <a href="/blog/tipos-de-forro-para-cortina/" class="d-blog-full-link">Abrir página do guia ↗</a>
-                </div>
-                <button type="button" class="d-blog-row__cta" onclick="openArticleSheet('telasolar')">⚡ Resumo</button>
-              </article>
-
-              <article class="d-blog-row">
-                <div class="d-blog-row__thumb" role="button" tabindex="0" aria-label="Ler resumo: Cortina motorizada elétrica ou a bateria" onclick="openArticleSheet('motorizada')">
-                  <img src="/duplo-sq.avif" alt="Cortina motorizada em pé-direito duplo" width="120" height="120" loading="lazy" decoding="async">
-                </div>
-                <div class="d-blog-row__info">
-                  <div class="d-blog-row__meta">
-                    <span>Pé-Direito Duplo · ⏱ 2 min</span>
-                  </div>
-                  <h4><a href="/blog/por-que-escolher-cortina-motorizada/">Cortina motorizada elétrica ou a bateria: o que prever na obra?</a></h4>
-                  <a href="/blog/por-que-escolher-cortina-motorizada/" class="d-blog-full-link">Abrir página do guia ↗</a>
-                </div>
-                <button type="button" class="d-blog-row__cta" onclick="openArticleSheet('motorizada')">⚡ Resumo</button>
-              </article>
-
-              <article class="d-blog-row">
-                <div class="d-blog-row__thumb" role="button" tabindex="0" aria-label="Ler resumo: Lavagem vertical de cortinas sob medida" onclick="openArticleSheet('lavagem')">
-                  <img src="/lavagem-vertical-cortinas-800.avif" alt="Lavagem e secagem vertical de cortinas sob medida" width="120" height="120" loading="lazy" decoding="async">
-                </div>
-                <div class="d-blog-row__info">
-                  <div class="d-blog-row__meta">
-                    <span>Conservação · ⏱ 2 min</span>
-                  </div>
-                  <h4><a href="/blog/lavagem-de-cortinas-sob-medida/">Por que nunca lavar cortina sob medida na máquina doméstica?</a></h4>
-                  <a href="/blog/lavagem-de-cortinas-sob-medida/" class="d-blog-full-link">Abrir página do guia ↗</a>
-                </div>
-                <button type="button" class="d-blog-row__cta" onclick="openArticleSheet('lavagem')">⚡ Resumo</button>
-              </article>
+          <ul class="d-guides-list">
+            <li><a href="/blog/altura-ideal-da-cortina/">Altura da cortina e medida do cortineiro de gesso</a></li>
+            <li><a href="/blog/tipos-de-forro-para-cortina/">Tela solar, blackout ou forro translúcido: qual usar</a></li>
+            <li><a href="/blog/o-que-e-blackout/">Blackout 70% ou 100%</a></li>
+            <li><a href="/blog/por-que-escolher-cortina-motorizada/">Cortina motorizada elétrica ou a bateria</a></li>
+            <li><a href="/blog/linho-para-cortinas/">Linho e gramatura do tecido</a></li>
+            <li><a href="/blog/bainha-de-cortina/">Bainha a 1 cm do piso</a></li>
+            <li><a href="/blog/lavagem-de-cortinas-sob-medida/">Lavagem de cortinas sob medida</a></li>
+            <li><a href="/videos/">Vídeos de obras reais</a></li>
+          </ul>
+          <p class="d-guides-all"><a href="/blog/">Ver todos os guias</a></p>
+          <p class="d-guides-videos">Vídeos de obras reais:
+${VIDEO_STORIES.map((s) => `            <a href="${s.pageUrl}">${esc(s.city)} · ${esc(s.sub)}</a>`).join('\n')}
+          </p>
+          <details class="d-isani-seo-summary">
+            <summary>Indicações do Isani por ambiente e medidas de obra</summary>
+            <div class="d-isani-seo-summary__body">
+              <p><strong>• Sala de Estar:</strong> Cortina Prega Wave, Prega Fêmea, Prega Macho ou Franzida em tecido encorpado com gramatura acima de 170 g/m² (toque de linho com até 10% de linho ou 100% poliéster que imita linho, ou tecido peletizado sedoso). Acabamento a 1 cm do piso e bainha dupla nos tecidos leves.</p>
+              <p><strong>• Sala de TV e Suítes:</strong> Cortina de tecido na frente com forro Blackout 100% (reduz de 5 a 6 °C na temperatura do ambiente e veda a luz mesmo em tecidos claros como branco ou areia) ou Blackout 70% (semi blackout para penumbra). Opção de transpasse central de 15 cm quando solicitado.</p>
+              <p><strong>• Varanda Gourmet e Sacada:</strong> Persiana Rolô em Tela Solar (Screen) ou Pinpoint com fibra de vidro, que filtra os raios UV e reduz o calor em até cerca de 11 °C mantendo a vista externa.</p>
+              <p><strong>• Escritório e Home Office:</strong> Persiana Horizontal de Madeira 50 mm, Persiana Romana ou Double Vision para controle preciso de reflexo nas telas.</p>
+              <p><strong>• Cozinha vs. Banheiro:</strong> Na cozinha indicamos Persiana Rolô Tela Solar 5% ou Horizontal de Alumínio (50 mm ou 16 mm). No banheiro (área com vapor e umidade) indicamos Persiana Rolô ou Horizontal de Alumínio de 16 mm, materiais laváveis que secam rápido e são fáceis de higienizar.</p>
+              <p><strong>• Cortineiro de Gesso, Tubo Suíço e Motorização:</strong> Cortineiro mínimo de 15 × 15 cm (18 a 20 cm para cortina dupla e 11 cm de distância entre trilhos caso o forro traseiro também seja Wave). Sem gesso em vãos acima de 2,00 m utilizamos Tubo Suíço para a cortina correr sem travar no suporte central. Na motorização, o trilho de cortina de tecido permite abertura manual na falta de luz e acionamento por leve toque, enquanto nas persianas motorizadas Rolô, Romana e Horizontal o freio do motor trava a abertura manual (exceto Painel e Vertical).</p>
             </div>
-          </div>
-
-          <div class="d-blog-more-links">
-            <a href="/blog/o-que-e-blackout/">Blackout 70% vs 100% ↗</a>
-            <a href="/blog/linho-para-cortinas/">Gramatura e Linho ↗</a>
-            <a href="/blog/bainha-de-cortina/">Bainha a 1 cm do Piso ↗</a>
-            <a href="/blog/">Todos os 16 Guias Técnicos ↗</a>
-          </div>
+          </details>
         </div>
       </section>
 
@@ -933,11 +752,10 @@ ${FAQ.map(
           </p>
 
           <div class="d-closing-cta">
-            <p class="d-kicker" style="color: var(--gold-mid);">Consultoria Gratuita nas 15 Cidades do Sul Fluminense</p>
             <h3>Sua janela merece o acabamento que faz a visita <em>perguntar quem fez.</em></h3>
-            <p>Volta Redonda, Barra Mansa, Resende, Itatiaia, Penedo, Visconde de Mauá, Maromba, Porto Real, Pinheiral, Piraí, Barra do Piraí, Valença, Vassouras, Miguel Pereira e Engenheiro Paulo de Frontin.</p>
+            <p>Consultoria gratuita em casa em Volta Redonda, Barra Mansa e mais 13 cidades do Sul Fluminense.</p>
             <a class="d-gold-btn" data-wa="fechamento" data-wa-custom="1" href="https://wa.me/5524993298763?text=Ol%C3%A1%2C%20vim%20do%20site%20da%20Shine%20e%20quero%20agendar%20minha%20consultoria%20gratuita%20em%20casa." target="_blank" rel="noopener">
-              Quero Minha Consultoria Gratuita em Casa →
+              Agendar consultoria gratuita
             </a>
           </div>
         </div>
@@ -955,7 +773,7 @@ ${FAQ.map(
               <small>Ateliê Sob Medida · Desde ${FOUNDED_YEAR}</small>
             </div>
           </a>
-          <p>Volta Redonda, RJ · Atendimento 100% em domicílio em 15 cidades do Sul Fluminense.<br>Seg a Sex, 08h às 17h · WhatsApp <a href="https://wa.me/5524993298763" data-wa="footer" style="color: var(--gold-light); font-weight: 700; text-decoration: none;">(24) 99329-8763</a></p>
+          <p>Volta Redonda, RJ · Atendimento 100% em domicílio em 15 cidades do Sul Fluminense.<br>Seg a Sex, 08h às 17h · WhatsApp <a href="https://wa.me/5524993298763" data-wa="footer" class="d-footer__wa">(24) 99329-8763</a></p>
         </div>
 
         <div class="d-footer__col">
