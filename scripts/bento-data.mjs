@@ -196,8 +196,7 @@ export function renderBentoSection({ isPortfolioPage = false } = {}) {
         <div class="d-container">
           <div class="d-sec-header">
             <p class="d-kicker">Acervo e Soluções · Obras Reais e Referências Sob Medida</p>
-            <h2 class="d-h2">Escolha o modelo <em>ou toque na foto para abrir a ficha.</em></h2>
-            <p class="d-sub">Filtre pela solução ideal para a sua janela ou toque no card para ver especificações, legenda do @shinecortinas, vídeo e orçamento rápido:</p>
+            ${isPortfolioPage ? '<h2 class="d-h2">Escolha o modelo <em>ou toque na foto para abrir a ficha.</em></h2>\n            <p class="d-sub">Filtre pela solução ideal para a sua janela ou toque no card para ver especificações, legenda do @shinecortinas, vídeo e orçamento rápido:</p>' : '<h2 class="d-h2">Obras entregues no Sul Fluminense</h2>\n            <p class="d-sub">Toque na foto para ver o vídeo e os detalhes da obra.</p>'}
           </div>
 
           <div class="d-intent-bar">

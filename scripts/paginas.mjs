@@ -490,7 +490,7 @@ export const PAGINAS = [
     ],
     faq: [
       ['O que é a ShineCortinas e o que ela oferece?', 'A ShineCortinas é uma empresa especializada em cortinas e persianas sob medida, com base em Volta Redonda (RJ), atendendo todo o Sul Fluminense desde 2009 com consultoria gratuita em domicílio, medição a laser, confecção e instalação por equipe própria.'],
-      ['Há quanto tempo a ShineCortinas existe?', 'Desde 2009 no Sul Fluminense, com mais de 9.000 ambientes transformados e nota 4,9 no Google, com 297 avaliações.'],
+      ['Há quanto tempo a ShineCortinas existe?', 'Desde 2009 no Sul Fluminense, com mais de 9.000 ambientes transformados e nota 4,9 no Google, com 303 avaliações.'],
       ['A ShineCortinas tem loja física?', 'Não trabalhamos com loja física aberta ao público. Nossa base fica em Volta Redonda (RJ) e atendemos exclusivamente no modelo de consultoria em domicílio: o consultor vai até a sua casa com o mostruário completo.'],
       ['Vocês atendem pousadas e ambientes comerciais?', 'Sim. A ShineCortinas atende residências, pousadas, chalés, hotéis e ambientes comerciais, com experiência especial em projetos para pousadas na região serrana do Sul Fluminense.'],
     ],

@@ -6,15 +6,15 @@ export const WA = 'https://wa.me/5524993298763?text=Ol%C3%A1%2C%20eu%20vim%20do%
 export const FONTS = 'https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap';
 export const CSS_V = '19';
 export const JS_V = '9';
-export const HOME_CSS_V = '10';
-export const HOME_JS_V = '12';
+export const HOME_CSS_V = '13';
+export const HOME_JS_V = '13';
 export const TODAY_BR = new Date().toLocaleDateString('en-CA', { timeZone: 'America/Sao_Paulo' });
 export const FOUNDED_YEAR = 2009;
 export const CURRENT_YEAR = new Date().getFullYear();
 export const YEARS_ACTIVE = CURRENT_YEAR - FOUNDED_YEAR;
 export const GOOGLE_RATING = '4.9';
 export const GOOGLE_RATING_PT = '4,9';
-export const GOOGLE_REVIEWS = '297';
+export const GOOGLE_REVIEWS = '303';
 
 export function mapOgImageToJpg(urlOrPath = '', fallbackHero = '') {
   const BASE = 'https://www.shinecortinas.com';
@@ -38,7 +38,7 @@ export function mapOgImageToJpg(urlOrPath = '', fallbackHero = '') {
 }
 
 export const syncBrandFacts = (s) => String(s)
-  .replace(/\b29[0-9] avaliações/g, `${GOOGLE_REVIEWS} avaliações`)
+  .replace(/\b(29|30)[0-9] avaliações/g, `${GOOGLE_REVIEWS} avaliações`)
   .replace(/\b1[6-9] anos\b/g, `${YEARS_ACTIVE} anos`);
 
 export const esc = (s) => String(s).replace(/&(?!(amp|lt|gt|quot|#\d+);)/g, '&amp;').replace(/"/g, '&quot;');

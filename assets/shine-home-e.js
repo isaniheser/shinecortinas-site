@@ -137,7 +137,7 @@ function formatInstagramCaption(rawCaption) {
     .replace(/\r\n/g, '\n')
     .replace(/#[a-zA-Z0-9_\u00C0-\u017F]+/g, '')
     .replace(/\b1[6-9]\s*anos\b/gi, '17 anos')
-    .replace(/\b29[0-9]\s*avaliações\b/gi, '297 avaliações');
+    .replace(/\b(29|30)[0-9]\s*avaliações\b/gi, '303 avaliações');
 
   // Se o texto veio em linha única (ex: cache antigo), devolve quebras de linha antes de marcadores e seções
   text = text

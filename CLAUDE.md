@@ -45,13 +45,15 @@ Toda alteração no site DEVE respeitar, simultaneamente, estas 5 premissas:
    busca citem em primeiro lugar. Para isso: conteúdo factual, schema.org rico
    (LocalBusiness, Service, FAQPage, BreadcrumbList, Organization), respostas
    diretas e bem estruturadas, FAQ em linguagem natural.
-3. **Estética refinada e Neuro Web Design / PNL.** Visual editorial e acolhedor.
-   Paleta: verde profundo (`#08130F` / `#16302A`), marfim/areia (`#FAF7F2` / `#F6F1E7`) e
-   **dourado champanhe acetinado uniforme sem estouro branco**
-   (`linear-gradient(135deg, #DDBB6E 0%, #C9A252 55%, #B38A3B 100%)`).
-   Fontes: Cormorant Garamond / Playfair Display (títulos) e Plus Jakarta Sans (corpo).
-   Copy construída com **Neuro Web Design e PNL** (emoção antes da técnica, ativando os
-   canais **Visual**, **Tátil/Cinestésico** e **Auditivo/Acústico**).
+3. **Estética refinada, clara e baseada em especialistas de conversão (decisão do Isani, 04/12/2026).**
+   Visual editorial, leve e acolhedor seguindo Nielsen Norman Group, Steve Krug, modelo LIFT,
+   Baymard, Unbounce e Google (nada de neuromarketing/PNL/psicologia das cores como base).
+   Paleta A "linho e verde-sálvia": fundo `#F6F1E8`/`#FBF8F2`, texto `#22261F`, botão principal
+   `#2F4A3F` (hover `#243A31`), detalhe `#8A6A33`, linhas `#E4DCCD`. Nada de faixas grandes
+   verde-escuras. Títulos e texto em Plus Jakarta Sans (sem serifa). Um só estilo de botão.
+   Copy clara: diz o que é e onde em poucos segundos; prova social (4,9★) perto do botão.
+   Aplicado via `assets/shine-home-e.css` (home) e bloco final de `assets/shine-aurora.css` (demais páginas).
+
 4. **Leve e mobile-first (Zero Fuga do Site).** Otimizado para smartphone acima de tudo.
    Imagens `.avif`, `loading="lazy"`, `decoding="async"`, preload só do hero com `imagesrcset`.
    Vídeos, Reels, fichas de obras e resumos do blog abrem dentro da própria página em
@@ -149,7 +151,7 @@ A beleza e a estrutura evoluem em cima destas premissas — nunca contra elas.
   - **Lavagem e Higienização de Cortinas (esclarecido pelo Isani, 17/10/2026):** a Shine oferece serviço completo de lavanderia especializada em domicílio: a equipe vai até a casa do cliente, retira as cortinas, lava, passa e entrega/reinstala no lugar. Utiliza **modo de lavagem e secagem vertical**, mantendo os vincos e as dobras originais para não danificar a peça (lavar de outra forma faz o tecido *"perder o DNA"* e perder o caimento). Inclui revisão técnica de ateliê e instalação que nenhuma lavanderia comum oferece: recolocação de **deslizantes soltos**, reparo de **costuras soltas**, avaliação e **reforço dos trilhos** se necessário e **ajuste de bainha** caso o tecido sofra encolhimento (com garantia da Shine). Escopo: lava **apenas cortinas de tecido (de pano)**; **não** lava persianas (Romana, Rolô, Double Vision etc.). Cidades atendidas na lavagem (por enquanto): **Volta Redonda, Barra Mansa, Resende, Barra do Piraí, Piraí e Pinheiral**.
   - **Números confirmados pelo Isani (set/2026):** empresa desde 2009; "mais de 9.000
     ambientes transformados". Podem ser usados no texto e no schema.
-  - **Nota do Google (Perfil da Empresa):** **4,9 com 297
+  - **Nota do Google (Perfil da Empresa):** **4,9 com 303
     avaliações**. Nunca escrever "5.0"; o número vem de `docs/dados-google/perfil.json` e `scripts/partials.mjs`.
     `aggregateRating` ativo no schema `LocalBusiness` (decisão de 14/10/2026). Horário oficial: **seg–sex 08:00–17:00**,
     já no `openingHoursSpecification` de todo LocalBusiness.
@@ -191,7 +193,7 @@ Ambientes/Aurora nas páginas internas e de cidades:
 - **Dourado Champanhe Acetinado Sem Estouro Branco:** nos botões e selos dourados, usar
   exclusivamente `linear-gradient(135deg, #DDBB6E 0%, #C9A252 55%, #B38A3B 100%)` sem brilho
   branco central que prejudique o contraste da tipografia.
-- **Hero Imponente + Consultor do Isani na Mesma Tela:** Hero com foto única ampla de
+- **(Substituído em 04/12/2026: hero claro com título "Cortinas e persianas sob medida em Volta Redonda e Barra Mansa", foto real de VR, 4,9★ e um botão; simulador saiu da home e o quadro técnico por ambiente ficou na seção de guias)** **Hero Imponente + Consultor do Isani na Mesma Tela:** Hero com foto única ampla de
   pé-direito duplo (`/duplo.avif` com `srcset`) e Simulador por Ambiente (Consultor do Isani)
   que atualiza a recomendação imediatamente no mesmo cartão visível, com link contextual para
   a página da solução correspondente.
@@ -200,7 +202,7 @@ Ambientes/Aurora nas páginas internas e de cidades:
   a cada clique), botão `♡` para salvar na pasta de referências e gavetas rápidas
   (*bottom-sheets*) com foto, vídeo real (Cloudflare Stream), diagnóstico do ambiente e CTA
   para o WhatsApp sem tirar o visitante da página.
-- **Barra Flutuante Inferior de 5 Atalhos (Estilo App):** fixa na base do celular com
+- **(Desativada em 04/12/2026, um objetivo por tela)** **Barra Flutuante Inferior de 5 Atalhos (Estilo App):** fixa na base do celular com
   `⌂ Início`, `✦ Consultor`, `⊞ Acervo`, `📖 Blog` e `☰ Menu` (gaveta completa com todas as
   soluções, guias técnicos do blog, vídeos de obras e pasta de salvos).
 - **Neuro Web Design e PNL nas Páginas de Produto, Cidades e Institucional:** abertura
@@ -225,7 +227,7 @@ Ambientes/Aurora nas páginas internas e de cidades:
   O `<head>` (title, metas, canonical, JSON-LD) é preservado do arquivo.
 - Estrutura das cidades: header → hero (foto + degradê verde, breadcrumb, H1) → faixa de
   confiança → "Imagine" (imagem + copy local) → story (imagem + copy local) →
-  prova (17 anos, 4,9 com 297 avaliações, 9 mil ambientes, equipe própria) → galeria clara →
+  prova (17 anos, 4,9 com 303 avaliações, 9 mil ambientes, equipe própria) → galeria clara →
   comparação "pela internet × com a Shine" → como funciona → depoimento (faixa
   verde) → FAQ com as 6 perguntas do schema visíveis → CTA final (faixa verde)
   → links internos + cidades próximas → rodapé claro → barra fixa (celular).

@@ -550,3 +550,131 @@
     display: none !important;
   }
 }
+
+/* ==========================================================================
+   SITE TODO EM LINHO (dez/2026, pedido do Isani em 04/12/2026)
+   Mesmo visual da página inicial: fundo claro, texto escuro, títulos sem serifa,
+   um só estilo de botão (verde-sálvia), nenhuma faixa grande escura.
+   Só aparência: textos, endereços, títulos e dados do Google não mudam.
+   ========================================================================== */
+body { background: #FBF8F2; color: #22261F; }
+body h1, body h2, body h3,
+body .sl-h1, body .sl-h2 {
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+  color: #22261F;
+}
+body h1 em, body h2 em, body h3 em { font-style: normal; color: inherit; }
+body .sl-kicker { color: #8A6A33; font-size: 13px; letter-spacing: 0; text-transform: none; }
+body .sl-kicker::before { display: none; }
+
+/* Cabeçalho claro */
+.sa-header { background: rgba(246, 241, 232, 0.96); border-bottom: 1px solid #E4DCCD; }
+.sa-brand, .sa-brand__text strong { color: #22261F !important; }
+.sa-brand__text small { color: #5C6157; }
+.sa-brand img { border-color: #E4DCCD; box-shadow: none; }
+.sa-nav a { color: #22261F !important; }
+.sa-nav a:hover, .sa-nav a[aria-current="page"] { color: #2F4A3F !important; }
+.sa-nav__consultor { background: #FFFFFF; color: #22261F; border-color: #E4DCCD; }
+.sa-saved-pill { background: #FFFFFF; color: #22261F !important; border-color: #E4DCCD; }
+
+/* Botões: um estilo só */
+.sa-gold-btn, body .sl-btn {
+  background: #2F4A3F !important;
+  color: #FFFFFF !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  text-shadow: none !important;
+}
+.sa-gold-btn:hover, body .sl-btn:hover { background: #243A31 !important; color: #FFFFFF !important; }
+.sa-header__cta .sa-gold-btn { background: transparent !important; color: #2F4A3F !important; border: 1.5px solid #2F4A3F !important; }
+
+/* Topo das páginas: foto em cima, texto escuro embaixo (sem véu escuro) */
+body .sl-hero { display: block; min-height: 0; background: #F6F1E8; color: #22261F; border-bottom: 1px solid #E4DCCD; }
+body .sl-hero__img { position: relative; inset: auto; height: clamp(240px, 42vw, 460px); }
+body .sl-hero__img::after { display: none; }
+body .sl-hero--pessoa .sl-hero__img { left: auto; }
+body .sl-hero__in { padding: 22px 0 32px; text-align: left; margin: 0; max-width: 780px; }
+body .sl-hero .sl-kicker { color: #8A6A33; text-shadow: none; }
+body .sl-hero .sl-h1 { color: #22261F; font-size: clamp(28px, 4vw, 46px); }
+body .sl-hero .sl-lede { color: #3D4238; }
+body .sl-hero .sl-note { color: #5C6157; }
+body .sl-hero__rule { display: none; }
+body .sl-hero .sl-crumbs, body .sl-hero .sl-crumbs a { color: #5C6157; }
+body .sl-hero--post { background: #F6F1E8; }
+body .sl-hero--post .sl-hero__in { padding: 28px 0 28px; }
+
+/* Faixas que eram verde-escuras */
+body .sl-band { background: #EFE8DB; color: #22261F; }
+body .sl-band .sl-kicker { color: #8A6A33; }
+body .sl-band h2, body .sl-band h2 em { color: #22261F; font-style: normal; }
+body .sl-band .sl-sub, body .sl-band .sl-note, body .sl-band p { color: #3D4238; }
+body .sl-band blockquote, body .sl-band cite { color: #22261F; }
+body .sl-compare__head > div:last-child { background: #2F4A3F; color: #FFFFFF; }
+body .sl-ed-closing { background: #EFE8DB; color: #22261F; }
+body .sl-ed-closing .sl-ed-label { color: #8A6A33; }
+body .sl-ed-closing h2 { color: #22261F; }
+body .sl-ed-closing p { color: #3D4238; }
+body .sl-bar { background: #F6F1E8; border-top: 1px solid #E4DCCD; box-shadow: 0 -6px 20px rgba(34, 38, 31, 0.08); }
+body .sl-embed { background: #E4DCCD; }
+
+/* Barra inferior de 5 atalhos sai (um objetivo por tela) */
+.sa-tabbar { display: none !important; }
+
+/* Tipografia única: o site todo sem serifa, como a página inicial */
+:root { --serif: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
+body .sl-h1 { text-shadow: none; }
+body .sl-h1 em { color: inherit; text-shadow: none; font-style: normal; }
+body .sl-quote, body .sl-band .sl-quote { color: #22261F; }
+body .sl-quotecard blockquote { color: inherit; }
+body .sl-header { background: #F6F1E8; color: #22261F; border-bottom: 1px solid #E4DCCD; }
+body .sl-logo { color: #22261F; }
+body .sl-ed-table th { background: #2F4A3F; }
+/* Botão do simulador na faixa da cidade: mesmo estilo dos outros chips */
+body .sl-citybar .sl-chip[style*="DDBB6E"] { background: #FFFFFF !important; color: #22261F !important; border-color: #E4DCCD !important; }
+/* Cartão escuro do simulador no rodapé sai (0,6% de uso; menos distração) */
+body .sl-footer > .sl-wrap > div[style*="#08130F"] { display: none; }
+body h1 em, body h2 em, body h3 em { font-style: normal !important; color: inherit !important; background: none !important; -webkit-text-fill-color: currentColor !important; text-shadow: none !important; }
+body .sl-hero .sl-hero__in,
+body .sl-hero--pessoa .sl-hero__in,
+body .sl-hero--interna .sl-hero__in,
+body .sl-hero--post .sl-hero__in { padding-top: 22px; padding-bottom: 32px; }
+body .sl-hero--pessoa, body .sl-hero--interna { min-height: 0; }
+body .sl-crumbs [aria-current="page"] { color: #22261F; }
+body .sl-hero--pessoa .sl-hero__img img { object-position: 50% 5%; }
+/* Botão Menu no cabeçalho (substitui a barra inferior no celular) */
+.sa-menu-btn { display: none; }
+@media (max-width: 960px) {
+  .sa-menu-btn { display: inline-flex; align-items: center; appearance: none; background: #FFFFFF; color: #22261F; border: 1px solid #E4DCCD; border-radius: 12px; padding: 8px 12px; font: 700 12.5px/1 'Plus Jakarta Sans', sans-serif; cursor: pointer; }
+}
+/* Cabeçalho cabe em celular estreito (04/12/2026) */
+@media (max-width: 440px) {
+  .sa-header .sa-brand__text small { display: none; }
+  .sa-header .sa-header__cta { gap: 6px; }
+  .sa-header .sa-menu-btn, .sa-header .sa-gold-btn { padding: 8px 11px; font-size: 12.5px; }
+}
+/* ===== LIMPEZA VISUAL (04/12/2026): menos enfeites, texto à esquerda, um estilo só (NN/g heurísticas 4 e 8) ===== */
+body .sl-section .sl-kicker, body .sl-band .sl-kicker, body .sl-ed-closing .sl-kicker { display: none !important; }
+body .sl-hero .sl-kicker { color: #5C6157 !important; letter-spacing: 0 !important; text-transform: none !important; font-weight: 600 !important; }
+body .sl-hero .sl-kicker::after, body .sl-kicker--center::after { display: none !important; }
+body .sl-center, body .sl-wrap.sl-center, body .sl-hero__in, body .sl-section .sl-h2, body .sl-section .sl-sub, body .sl-band, body .sl-band * { text-align: left !important; }
+body .sl-center .sl-btn { margin-left: 0 !important; }
+body .sl-citybar, body .sl-strip, body .sl-seals, body .sl-btn--ghost { display: none !important; }
+body .sl-gallery *, body .sl-quote, body .sl-card * { font-style: normal !important; }
+body .sl-quote { font-size: clamp(19px, 2.4vw, 24px) !important; line-height: 1.5 !important; }
+body .sl-card { box-shadow: none !important; border: 1px solid #E4DCCD !important; border-radius: 14px !important; }
+body .sl-section { padding-top: 56px; padding-bottom: 56px; }
+body .sl-stat__n { font-family: 'Plus Jakarta Sans', sans-serif !important; font-weight: 800 !important; color: #22261F !important; }
+body .sl-step__n { font-family: 'Plus Jakarta Sans', sans-serif !important; font-weight: 800 !important; color: #2F4A3F !important; }
+body .sl-hero__in > p:last-child[style*="uppercase"], body .sl-note { text-transform: none !important; letter-spacing: 0 !important; }
+body .sl-section, body .sl-section *, body .sl-band *, body .sl-footer, body .sl-footer *, body .sl-ed-closing * { text-align: left !important; }
+body .sl-section .sl-btn, body .sl-band .sl-btn { text-align: center !important; }
+body .sl-card__body > span, body .sl-post > span, body .sl-gallery figcaption > span { display: none !important; }
+body .sl-gallery figcaption p { font-size: 14px !important; font-weight: 600 !important; color: #22261F !important; }
+body .sl-quote-by small { color: #5C6157 !important; }
+body .sl-footer__grid, body .sl-footer .sl-links { justify-items: start !important; justify-content: flex-start !important; }
+body .sl-links a { background: none !important; border: 0 !important; border-bottom: 1px solid #E4DCCD !important; border-radius: 0 !important; box-shadow: none !important; padding: 10px 0 !important; text-align: left !important; justify-content: flex-start !important; color: #22261F !important; font-weight: 600 !important; }
+body .sl-citypop__list a, body .sl-chips a { background: none !important; border: 0 !important; padding: 4px 0 !important; color: #2F4A3F !important; font-weight: 600 !important; text-decoration: underline; text-underline-offset: 3px; box-shadow: none !important; }
+body .sl-logo, body .sl-footer .sl-logo { margin-left: 0 !important; }
