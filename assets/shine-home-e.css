@@ -2636,3 +2636,9 @@ body.pv-home { background: #F6F1E8; color: #22261F; }
 @media (max-width: 960px) {
   .d-menu-btn { display: inline-flex; align-items: center; appearance: none; background: #FFFFFF; color: #22261F; border: 1px solid #E4DCCD; border-radius: 12px; padding: 8px 12px; font: 700 12.5px/1 var(--sans); cursor: pointer; }
 }
+/* Cabeçalho cabe em celular estreito (04/12/2026) */
+@media (max-width: 440px) {
+  .d-header .d-brand__text small { display: none; }
+  .d-header .d-header__cta { gap: 6px; }
+  .d-header .d-menu-btn, .d-header .d-header__cta .d-gold-btn { padding: 8px 11px; font-size: 12.5px; }
+}

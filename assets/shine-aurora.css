@@ -649,3 +649,9 @@ body .sl-hero--pessoa .sl-hero__img img { object-position: 50% 5%; }
 @media (max-width: 960px) {
   .sa-menu-btn { display: inline-flex; align-items: center; appearance: none; background: #FFFFFF; color: #22261F; border: 1px solid #E4DCCD; border-radius: 12px; padding: 8px 12px; font: 700 12.5px/1 'Plus Jakarta Sans', sans-serif; cursor: pointer; }
 }
+/* Cabeçalho cabe em celular estreito (04/12/2026) */
+@media (max-width: 440px) {
+  .sa-header .sa-brand__text small { display: none; }
+  .sa-header .sa-header__cta { gap: 6px; }
+  .sa-header .sa-menu-btn, .sa-header .sa-gold-btn { padding: 8px 11px; font-size: 12.5px; }
+}
