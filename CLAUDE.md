@@ -151,7 +151,7 @@ A beleza e a estrutura evoluem em cima destas premissas — nunca contra elas.
   - **Lavagem e Higienização de Cortinas (esclarecido pelo Isani, 17/10/2026):** a Shine oferece serviço completo de lavanderia especializada em domicílio: a equipe vai até a casa do cliente, retira as cortinas, lava, passa e entrega/reinstala no lugar. Utiliza **modo de lavagem e secagem vertical**, mantendo os vincos e as dobras originais para não danificar a peça (lavar de outra forma faz o tecido *"perder o DNA"* e perder o caimento). Inclui revisão técnica de ateliê e instalação que nenhuma lavanderia comum oferece: recolocação de **deslizantes soltos**, reparo de **costuras soltas**, avaliação e **reforço dos trilhos** se necessário e **ajuste de bainha** caso o tecido sofra encolhimento (com garantia da Shine). Escopo: lava **apenas cortinas de tecido (de pano)**; **não** lava persianas (Romana, Rolô, Double Vision etc.). Cidades atendidas na lavagem (por enquanto): **Volta Redonda, Barra Mansa, Resende, Barra do Piraí, Piraí e Pinheiral**.
   - **Números confirmados pelo Isani (set/2026):** empresa desde 2009; "mais de 9.000
     ambientes transformados". Podem ser usados no texto e no schema.
-  - **Nota do Google (Perfil da Empresa):** **4,9 com 297
+  - **Nota do Google (Perfil da Empresa):** **4,9 com 303
     avaliações**. Nunca escrever "5.0"; o número vem de `docs/dados-google/perfil.json` e `scripts/partials.mjs`.
     `aggregateRating` ativo no schema `LocalBusiness` (decisão de 14/10/2026). Horário oficial: **seg–sex 08:00–17:00**,
     já no `openingHoursSpecification` de todo LocalBusiness.
@@ -227,7 +227,7 @@ Ambientes/Aurora nas páginas internas e de cidades:
   O `<head>` (title, metas, canonical, JSON-LD) é preservado do arquivo.
 - Estrutura das cidades: header → hero (foto + degradê verde, breadcrumb, H1) → faixa de
   confiança → "Imagine" (imagem + copy local) → story (imagem + copy local) →
-  prova (17 anos, 4,9 com 297 avaliações, 9 mil ambientes, equipe própria) → galeria clara →
+  prova (17 anos, 4,9 com 303 avaliações, 9 mil ambientes, equipe própria) → galeria clara →
   comparação "pela internet × com a Shine" → como funciona → depoimento (faixa
   verde) → FAQ com as 6 perguntas do schema visíveis → CTA final (faixa verde)
   → links internos + cidades próximas → rodapé claro → barra fixa (celular).
