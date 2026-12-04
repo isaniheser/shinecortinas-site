@@ -2432,3 +2432,109 @@ body.is-mobile-sim .d-ig-tab {
   position: relative;
 }
 body.is-mobile-sim .d-ig-tab.is-highlight { color: var(--gold-mid); }
+
+/* ==========================================================================
+   PRIMEIRA TELA EM LINHO (dez/2026, aprovada pelo Isani em 04/12/2026)
+   Fundo claro, texto escuro, uma cor forte só no botão principal.
+   Mesma paleta da /lp/decoracao/ (paleta A: linho e verde-sálvia).
+   ========================================================================== */
+.d-header.d-header--linho {
+  background: rgba(246, 241, 232, 0.96);
+  border-bottom: 1px solid #E4DCCD;
+}
+.d-header--linho .d-brand__text strong { color: #22261F; }
+.d-header--linho .d-brand__text small { color: #5C6157; }
+.d-header--linho .d-nav a { color: #22261F; }
+.d-header--linho .d-nav a:hover { color: #2F4A3F; }
+.d-header--linho .d-saved-badge { color: #22261F; border-color: #E4DCCD; background: #FFFFFF; }
+.d-header--linho .d-header__cta .d-gold-btn {
+  background: transparent;
+  color: #2F4A3F;
+  border: 1.5px solid #2F4A3F;
+  box-shadow: none;
+}
+.d-hero.d-hero--linho {
+  background: #F6F1E8;
+  border-bottom: 1px solid #E4DCCD;
+  padding: 40px 24px 44px;
+}
+.d-hero--linho .d-hero__grid { grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr); align-items: center; }
+.d-hero--linho h1 {
+  font-family: var(--sans);
+  font-weight: 800;
+  font-size: clamp(30px, 3.6vw, 48px);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  color: #22261F;
+  margin-bottom: 16px;
+  max-width: 15em;
+}
+.d-hero--linho .d-hero__lead {
+  font-size: 17px;
+  color: #3D4238;
+  margin-bottom: 18px;
+}
+.d-hero__rating {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 8px;
+  font-size: 15px;
+  color: #22261F;
+  text-decoration: none;
+  margin-bottom: 20px;
+}
+.d-hero__stars { color: #B0841F; letter-spacing: 1px; font-size: 17px; }
+.d-hero__rating strong { font-size: 17px; font-weight: 800; }
+.d-hero__rating span:last-child { text-decoration: underline; text-decoration-color: #C9BFAE; text-underline-offset: 3px; }
+.d-hero--linho .d-hero__actions { align-items: center; gap: 18px; margin-bottom: 18px; }
+.d-hero__btn {
+  display: inline-block;
+  background: #2F4A3F;
+  color: #FFFFFF;
+  font-weight: 800;
+  font-size: 16px;
+  padding: 16px 28px;
+  border-radius: 12px;
+  text-decoration: none;
+  transition: background 0.2s;
+}
+.d-hero__btn:hover { background: #243A31; }
+.d-hero__btn:focus-visible, .d-hero__more:focus-visible, .d-hero__rating:focus-visible { outline: 3px solid #8A6A33; outline-offset: 3px; }
+.d-hero__more { color: #2F4A3F; font-weight: 700; font-size: 15px; text-decoration: none; }
+.d-hero__facts { font-size: 14px; color: #5C6157; }
+.d-hero__photo { position: relative; margin: 0; border-radius: 18px; overflow: hidden; background: #E4DCCD; }
+.d-hero__photo img { display: block; width: 100%; height: 540px; object-fit: cover; }
+.d-hero__photo figcaption {
+  position: absolute;
+  left: 12px;
+  bottom: 12px;
+  background: rgba(255, 255, 255, 0.94);
+  color: #22261F;
+  font-size: 12.5px;
+  font-weight: 700;
+  padding: 5px 11px;
+  border-radius: 999px;
+}
+/* Barra inferior de 5 atalhos sai: um objetivo por tela (LIFT: distração). */
+.pv-home .d-ig-tabbar { display: none !important; }
+.pv-home .d-footer { padding-bottom: calc(24px + env(safe-area-inset-bottom)); }
+
+@media (max-width: 960px) {
+  .d-hero.d-hero--linho { padding: 12px 14px 24px; }
+  .d-hero--linho .d-hero__grid { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  .d-hero--linho .d-hero__stage { order: -1; }
+  .d-hero__photo img { height: 300px; }
+  .d-hero--linho h1 { font-size: 27px; margin-bottom: 10px; }
+  .d-hero--linho .d-hero__lead { font-size: 15.5px; margin-bottom: 12px; }
+  .d-hero__rating { margin-bottom: 14px; font-size: 14px; }
+  .d-hero--linho .d-hero__actions { flex-direction: column; align-items: stretch; gap: 10px; margin-bottom: 12px; }
+  .d-hero__btn { text-align: center; width: 100%; padding: 16px 14px; }
+  .d-hero__more { text-align: center; }
+  .d-hero__facts { font-size: 13px; text-align: center; }
+  .d-header--linho .d-header__cta .d-gold-btn { padding: 8px 13px; }
+}
+.d-header--linho .d-header__cta .d-gold-btn span { font-weight: inherit; }
+@media (max-width: 960px) {
+  .d-hero__facts { padding: 0 56px; }
+}

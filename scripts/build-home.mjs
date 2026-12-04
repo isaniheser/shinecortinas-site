@@ -29,9 +29,12 @@ const BASE = 'https://www.shinecortinas.com';
 const TODAY = TODAY_BR;
 
 const HOME_TITLE =
-  'ShineCortinas | Cortinas, Persianas e Motorizadas Sob Medida';
+  'ShineCortinas | Loja e Ateliê de Cortinas e Persianas Sob Medida';
+// Open Graph/Twitter e schema mantêm o texto anterior (o <title> e a description foram trocados à mão no index.html).
+const SOCIAL_TITLE = 'ShineCortinas | Cortinas, Persianas e Motorizadas Sob Medida';
+const SOCIAL_DESC = 'Cortinas sob medida, Wave, persianas e motorizadas em Volta Redonda, Resende e Sul Fluminense. Mostruário em casa, medição a laser e instalação própria.';
 const HOME_DESC =
-  'Cortinas sob medida, Wave, persianas e motorizadas em Volta Redonda, Resende e Sul Fluminense. Mostruário em casa, medição a laser e instalação própria.';
+  'Loja e ateliê de cortinas sob medida, Wave, persianas e motorizadas em Volta Redonda, Resende e Sul Fluminense. Mostruário em casa, medição a laser e 12x.';
 
 const CITIES = [
   ['volta-redonda', 'Volta Redonda'],
@@ -442,7 +445,7 @@ const schemaJson = {
       '@type': 'WebPage',
       '@id': `${BASE}/`,
       url: `${BASE}/`,
-      name: HOME_TITLE,
+      name: SOCIAL_TITLE,
       inLanguage: 'pt-BR',
       isPartOf: { '@id': `${BASE}/#website` },
       about: { '@id': `${BASE}/#biz` },
@@ -478,8 +481,8 @@ const html = `<!DOCTYPE html>
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
   <meta property="og:site_name" content="ShineCortinas">
-  <meta property="og:title" content="${HOME_TITLE}">
-  <meta property="og:description" content="${HOME_DESC}">
+  <meta property="og:title" content="${SOCIAL_TITLE}">
+  <meta property="og:description" content="${SOCIAL_DESC}">
   <meta property="og:url" content="${BASE}/">
   <meta property="og:image" content="${BASE}/og-cover.jpg">
   <meta property="og:image:width" content="1200">
@@ -487,8 +490,8 @@ const html = `<!DOCTYPE html>
   <meta property="og:image:alt" content="Sala vestida do teto ao piso com cortina sob medida ShineCortinas">
 
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="${HOME_TITLE}">
-  <meta name="twitter:description" content="${HOME_DESC}">
+  <meta name="twitter:title" content="${SOCIAL_TITLE}">
+  <meta name="twitter:description" content="${SOCIAL_DESC}">
   <meta name="twitter:image" content="${BASE}/og-cover.jpg">
 
   <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96">
@@ -497,7 +500,7 @@ const html = `<!DOCTYPE html>
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
 
-  <link rel="preload" as="image" href="/duplo.avif" imagesrcset="/duplo-800.avif?v=2 760w, /duplo-1100.avif 1100w, /duplo.avif 1696w" imagesizes="(max-width: 960px) calc(100vw - 28px), 580px" fetchpriority="high" type="image/avif">
+  <link rel="preload" as="image" href="/hall-wave-volta-redonda.avif" imagesrcset="/hall-wave-volta-redonda-800.avif 800w, /hall-wave-volta-redonda.avif 1216w" imagesizes="(max-width: 960px) calc(100vw - 28px), 520px" fetchpriority="high" type="image/avif">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" as="style" href="${FONTS}">
@@ -516,7 +519,7 @@ ${JSON.stringify(schemaJson, null, 2)}
   <a href="#conteudo" class="skip-link">Pular para o conteúdo principal</a>
   <div id="site-viewport">
     <!-- HEADER GLASSMORPHIC STICKY -->
-    <header class="d-header">
+    <header class="d-header d-header--linho">
       <div class="d-header__in">
         <a href="/" class="d-brand">
           <img src="/logo-shine.avif" alt="ShineCortinas Cortinas e Persianas Sob Medida" width="42" height="42" decoding="async">
@@ -538,60 +541,42 @@ ${JSON.stringify(schemaJson, null, 2)}
             <span>♡</span> <span id="header-saved-count">0 salvas</span>
           </a>
           <a class="d-gold-btn" data-wa="header" data-wa-custom="1" href="https://wa.me/5524993298763?text=Ol%C3%A1%2C%20vim%20do%20site%20da%20Shine%20e%20quero%20agendar%20minha%20consultoria%20gratuita." target="_blank" rel="noopener">
-            <span class="d-hide-mob">Receber </span>Ateliê em Casa →
+            <span class="d-hide-mob">Falar no </span>WhatsApp
           </a>
         </div>
       </div>
     </header>
 
     <main id="conteudo">
-      <!-- HERO COM 1 ÚNICA FOTO IMPONENTE -->
-      <section class="d-hero" id="top">
+      <!-- HERO (dez/2026): diz o que é e onde, prova social junto do botão, 1 ação principal.
+           Base: NN/g (10 s e primeira tela), LIFT (clareza/relevância), Baymard (dúvida perto do botão). -->
+      <section class="d-hero d-hero--linho" id="top">
         <div class="d-hero__grid">
-          <div>
-            <h1>
-              <span class="d-hero-kicker" data-city-chip>Cortinas e Persianas Sob Medida · <span data-city-label>Atendemos todo o Sul Fluminense</span></span>
-              Sabe aquela sala que faz a visita parar na porta? <em>O segredo nunca é só o sofá.</em>
-            </h1>
-            <p class="d-hero__lead">
-              <strong>Não arrisque escolher por foto:</strong> levamos o mostruário até a sua sala para você escolher tocando no tecido, contra a luz real da sua janela.
-            </p>
+          <div class="d-hero__copy">
+            <h1>Cortinas e persianas sob medida em Volta Redonda e Barra Mansa</h1>
+            <p class="d-hero__lead">Levamos o mostruário até a sua casa, medimos e instalamos com equipe própria. A consultoria em casa é gratuita.</p>
+
+            <a class="d-hero__rating" href="#avaliacoes">
+              <span class="d-hero__stars" aria-hidden="true">★★★★★</span>
+              <strong>${GOOGLE_RATING_PT}</strong>
+              <span>${GOOGLE_REVIEWS} avaliações no Google</span>
+            </a>
 
             <div class="d-hero__actions">
-              <a class="d-gold-btn" data-wa="hero" data-wa-custom="1" href="https://wa.me/5524993298763?text=Ol%C3%A1%2C%20vim%20do%20site%20da%20Shine%20e%20quero%20receber%20o%20consultor%20com%20as%20amostras%20em%20casa." target="_blank" rel="noopener">
-                Quero Minha Consultoria Gratuita em Casa →
+              <a class="d-hero__btn" data-wa="hero" data-wa-custom="1" href="https://wa.me/5524993298763?text=Ol%C3%A1%2C%20vim%20do%20site%20da%20Shine%20e%20quero%20agendar%20a%20consultoria%20gratuita%20em%20casa." target="_blank" rel="noopener">
+                Agendar consultoria gratuita
               </a>
+              <a class="d-hero__more" href="#portfolio">Ver fotos de obras ↓</a>
             </div>
 
-            <div class="d-app-chips">
-              <div class="d-trust-chip">
-                <small>Google</small>
-                <strong>${GOOGLE_RATING_PT} ★</strong>
-                <span>${GOOGLE_REVIEWS} Avaliações</span>
-              </div>
-              <div class="d-trust-chip">
-                <small>Tradição</small>
-                <strong><b data-since="${FOUNDED_YEAR}" style="font-weight:inherit;">${YEARS_ACTIVE}</b> Anos</strong>
-                <span>Ateliê Próprio</span>
-              </div>
-              <div class="d-trust-chip">
-                <small>Segurança</small>
-                <strong>Até 5</strong>
-                <span>Anos Garantia*</span>
-              </div>
-            </div>
-            <p class="d-warranty-note">*Garantia de 1 ano para cortinas e persianas não motorizadas e até 5 anos para projetos motorizados. Parcelamento em até 12x.</p>
+            <p class="d-hero__facts">Desde ${FOUNDED_YEAR} · garantia de 1 a 5 anos · a comodidade de parcelar em até 12x</p>
           </div>
 
           <div class="d-hero__stage">
-            <div class="d-hero__single-frame" role="button" tabindex="0" style="cursor: pointer;" onclick="openVideoModal('📍 Resende · Cortina Wave Motorizada', 'bf8afe030678afeb1e9bb2ebc369d4c4', 'Quero orçar uma Cortina Wave Motorizada como a da obra de Resende.', '/videos/cortina-motorizada-wave-resende/')">
-              <span class="d-frame-pill">Pé-Direito Duplo · Do Teto ao Piso</span>
-              <img src="/duplo.avif" srcset="/duplo-800.avif?v=2 760w, /duplo-1100.avif 1100w, /duplo.avif 1696w" sizes="(max-width: 960px) calc(100vw - 28px), 580px" alt="Cortina Prega Wave sob medida do teto ao piso em pé-direito duplo no Sul Fluminense" width="800" height="500" fetchpriority="high" decoding="async">
-              <button type="button" class="d-hero-video-trigger" onclick="event.stopPropagation(); openVideoModal('📍 Resende · Cortina Wave Motorizada', 'bf8afe030678afeb1e9bb2ebc369d4c4', 'Quero orçar uma Cortina Wave Motorizada como a da obra de Resende.', '/videos/cortina-motorizada-wave-resende/')">
-                <span>▶ Ver vídeo de obra real em Resende</span>
-                <span>0:15</span>
-              </button>
-            </div>
+            <figure class="d-hero__photo">
+              <img src="/hall-wave-volta-redonda.avif" srcset="/hall-wave-volta-redonda-800.avif 800w, /hall-wave-volta-redonda.avif 1216w" sizes="(max-width: 960px) calc(100vw - 28px), 520px" alt="Obra real de Cortina Wave em pé-direito alto instalada pela Shine em Volta Redonda" width="1216" height="1632" fetchpriority="high" decoding="async">
+              <figcaption>Obra real · Volta Redonda</figcaption>
+            </figure>
           </div>
         </div>
       </section>
