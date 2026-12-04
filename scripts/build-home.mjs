@@ -500,7 +500,7 @@ const html = `<!DOCTYPE html>
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
 
-  <link rel="preload" as="image" href="/hall-wave-volta-redonda.avif" imagesrcset="/hall-wave-volta-redonda-800.avif 800w, /hall-wave-volta-redonda.avif 1216w" imagesizes="(max-width: 960px) calc(100vw - 28px), 520px" fetchpriority="high" type="image/avif">
+  <link rel="preload" as="image" href="/hall-wave-volta-redonda.avif" fetchpriority="high" type="image/avif">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" as="style" href="${FONTS}">
@@ -574,7 +574,7 @@ ${JSON.stringify(schemaJson, null, 2)}
 
           <div class="d-hero__stage">
             <figure class="d-hero__photo">
-              <img src="/hall-wave-volta-redonda.avif" srcset="/hall-wave-volta-redonda-800.avif 800w, /hall-wave-volta-redonda.avif 1216w" sizes="(max-width: 960px) calc(100vw - 28px), 520px" alt="Obra real de Cortina Wave em pé-direito alto instalada pela Shine em Volta Redonda" width="1216" height="1632" fetchpriority="high" decoding="async">
+              <img src="/hall-wave-volta-redonda.avif" alt="Obra real de Cortina Wave em pé-direito alto instalada pela Shine em Volta Redonda" width="800" height="1000" fetchpriority="high" decoding="async">
               <figcaption>Obra real · Volta Redonda</figcaption>
             </figure>
           </div>
