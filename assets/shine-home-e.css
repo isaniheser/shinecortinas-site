@@ -2642,3 +2642,48 @@ body.pv-home { background: #F6F1E8; color: #22261F; }
   .d-header .d-header__cta { gap: 6px; }
   .d-header .d-menu-btn, .d-header .d-header__cta .d-gold-btn { padding: 8px 11px; font-size: 12.5px; }
 }
+/* ===== LIMPEZA VISUAL (04/12/2026): menos enfeites, um estilo só (NN/g heurística 8, Krug) ===== */
+.pv-home .d-portfolio-sec .d-kicker,
+.pv-home .d-reviews-sec .d-kicker,
+.pv-home .d-consultoria-sec .d-kicker,
+.pv-home .d-guides-lite .d-kicker,
+.pv-home #cidades .d-kicker,
+.pv-home #faq .d-kicker { display: none !important; }
+.pv-home .d-h2 { letter-spacing: -0.01em; }
+.pv-home section { padding-top: 56px; padding-bottom: 56px; }
+/* Obras: só as fotos e o nome da obra */
+.pv-home .d-intent-bar, .pv-home .d-subgroup-panel, .pv-home .d-hashtag-rule-badge,
+.pv-home .d-ig-tile__top, .pv-home .d-ig-tile__bottom span, .pv-home .d-bento-counter,
+.pv-home .d-portfolio-caption, .pv-home .d-selection-bar { display: none !important; }
+.pv-home .d-ig-tile { border-radius: 14px; box-shadow: none; }
+.pv-home .d-ig-tile__bottom { background: linear-gradient(transparent, rgba(0,0,0,.55)); padding: 28px 12px 10px; }
+.pv-home .d-ig-tile__bottom strong { font-family: var(--sans); font-weight: 700; font-size: 14px; letter-spacing: 0; color: #fff; }
+.pv-home .d-bento-more-btn { background: transparent; border: 1px solid #22261F; color: #22261F; border-radius: 12px; box-shadow: none; font-weight: 700; }
+.pv-home .d-solutions-bar { background: transparent; border: 0; padding: 8px 0 0; }
+.pv-home .d-solutions-bar__title { font: 700 14px/1.4 var(--sans); letter-spacing: 0; text-transform: none; color: #5C6157; margin-bottom: 6px; }
+.pv-home .d-solutions-links { display: flex; flex-wrap: wrap; gap: 4px 16px; }
+.pv-home .d-solutions-links a { background: none !important; border: 0 !important; padding: 2px 0 !important; border-radius: 0; color: #2F4A3F; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; box-shadow: none !important; }
+/* Avaliações: nota + depoimentos, sem botões e selos extras */
+.pv-home .d-g-scorecard__actions, .pv-home .d-review-card footer, .pv-home .d-reviews-swipe-hint, .pv-home .d-g-logo-box { display: none !important; }
+.pv-home .d-g-scorecard { background: transparent; border: 0; box-shadow: none; padding: 0; margin-bottom: 14px; }
+.pv-home .d-review-card { box-shadow: none; border: 1px solid #E4DCCD; }
+/* Como funciona: lista simples numerada */
+.pv-home .d-step-cards { gap: 0; }
+.pv-home .d-step-card { background: transparent !important; border: 0 !important; border-left: 0 !important; border-top: 1px solid #E4DCCD !important; border-radius: 0 !important; box-shadow: none !important; padding: 14px 0 !important; }
+/* Guias: lista com linhas, sem caixas */
+.pv-home .d-guides-list { display: block; }
+.pv-home .d-guides-list li { border-top: 1px solid #E4DCCD; }
+.pv-home .d-guides-list li:last-child { border-bottom: 1px solid #E4DCCD; }
+.pv-home .d-guides-list a { display: flex; justify-content: space-between; gap: 12px; background: none !important; border: 0 !important; box-shadow: none !important; border-radius: 0 !important; padding: 14px 0 !important; font-weight: 600; color: #22261F; text-decoration: none; }
+.pv-home .d-guides-list a::after { content: "→"; color: #2F4A3F; }
+.pv-home .d-guides-videos { display: block; line-height: 1.9; }
+.pv-home .d-guides-videos a { font-weight: 600; text-decoration: none; color: #2F4A3F; margin-right: 6px; }
+.pv-home .d-guides-videos a:not(:last-child)::after { content: " ·"; color: #8E9389; }
+/* Cidades: lista de links em duas colunas, sem pílulas */
+.pv-home .d-cities-pills { display: grid; grid-template-columns: 1fr 1fr; gap: 0 18px; }
+.pv-home .d-cities-pills a, .pv-home .d-cities-pills a:last-child { background: none !important; border: 0 !important; border-bottom: 1px solid #E4DCCD !important; border-radius: 0 !important; padding: 11px 0 !important; text-align: left; justify-content: flex-start; color: #22261F !important; font-weight: 600; box-shadow: none !important; }
+.pv-home .d-cities-pills a:last-child { grid-column: 1 / -1; color: #2F4A3F !important; text-decoration: underline; text-underline-offset: 3px; border-bottom: 0 !important; }
+/* Perguntas: linhas, não caixas */
+.pv-home .d-faq-item { background: transparent !important; border: 0 !important; border-top: 1px solid #E4DCCD !important; border-radius: 0 !important; box-shadow: none !important; margin: 0 !important; }
+.pv-home .d-faq-item:last-of-type { border-bottom: 1px solid #E4DCCD !important; }
+.pv-home .d-faq-item summary { padding-left: 0 !important; padding-right: 0 !important; }

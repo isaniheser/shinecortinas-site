@@ -655,3 +655,26 @@ body .sl-hero--pessoa .sl-hero__img img { object-position: 50% 5%; }
   .sa-header .sa-header__cta { gap: 6px; }
   .sa-header .sa-menu-btn, .sa-header .sa-gold-btn { padding: 8px 11px; font-size: 12.5px; }
 }
+/* ===== LIMPEZA VISUAL (04/12/2026): menos enfeites, texto à esquerda, um estilo só (NN/g heurísticas 4 e 8) ===== */
+body .sl-section .sl-kicker, body .sl-band .sl-kicker, body .sl-ed-closing .sl-kicker { display: none !important; }
+body .sl-hero .sl-kicker { color: #5C6157 !important; letter-spacing: 0 !important; text-transform: none !important; font-weight: 600 !important; }
+body .sl-hero .sl-kicker::after, body .sl-kicker--center::after { display: none !important; }
+body .sl-center, body .sl-wrap.sl-center, body .sl-hero__in, body .sl-section .sl-h2, body .sl-section .sl-sub, body .sl-band, body .sl-band * { text-align: left !important; }
+body .sl-center .sl-btn { margin-left: 0 !important; }
+body .sl-citybar, body .sl-strip, body .sl-seals, body .sl-btn--ghost { display: none !important; }
+body .sl-gallery *, body .sl-quote, body .sl-card * { font-style: normal !important; }
+body .sl-quote { font-size: clamp(19px, 2.4vw, 24px) !important; line-height: 1.5 !important; }
+body .sl-card { box-shadow: none !important; border: 1px solid #E4DCCD !important; border-radius: 14px !important; }
+body .sl-section { padding-top: 56px; padding-bottom: 56px; }
+body .sl-stat__n { font-family: 'Plus Jakarta Sans', sans-serif !important; font-weight: 800 !important; color: #22261F !important; }
+body .sl-step__n { font-family: 'Plus Jakarta Sans', sans-serif !important; font-weight: 800 !important; color: #2F4A3F !important; }
+body .sl-hero__in > p:last-child[style*="uppercase"], body .sl-note { text-transform: none !important; letter-spacing: 0 !important; }
+body .sl-section, body .sl-section *, body .sl-band *, body .sl-footer, body .sl-footer *, body .sl-ed-closing * { text-align: left !important; }
+body .sl-section .sl-btn, body .sl-band .sl-btn { text-align: center !important; }
+body .sl-card__body > span, body .sl-post > span, body .sl-gallery figcaption > span { display: none !important; }
+body .sl-gallery figcaption p { font-size: 14px !important; font-weight: 600 !important; color: #22261F !important; }
+body .sl-quote-by small { color: #5C6157 !important; }
+body .sl-footer__grid, body .sl-footer .sl-links { justify-items: start !important; justify-content: flex-start !important; }
+body .sl-links a { background: none !important; border: 0 !important; border-bottom: 1px solid #E4DCCD !important; border-radius: 0 !important; box-shadow: none !important; padding: 10px 0 !important; text-align: left !important; justify-content: flex-start !important; color: #22261F !important; font-weight: 600 !important; }
+body .sl-citypop__list a, body .sl-chips a { background: none !important; border: 0 !important; padding: 4px 0 !important; color: #2F4A3F !important; font-weight: 600 !important; text-decoration: underline; text-underline-offset: 3px; box-shadow: none !important; }
+body .sl-logo, body .sl-footer .sl-logo { margin-left: 0 !important; }
