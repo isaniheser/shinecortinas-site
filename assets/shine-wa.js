@@ -97,8 +97,11 @@
     return 'Olá, vim do site da Shine.' + where + ' Quero falar com um consultor sobre cortinas e persianas (vi: ' + ctx + ').';
   }
 
-  // Apenas smartphones reais usam esquema nativo whatsapp://send; iPads/tablets e computadores usam wa.me.
-  var IS_PHONE = /Android.*Mobile|iPhone|iPod/i.test(navigator.userAgent || '');
+  // Apenas smartphones reais fora de WebViews internos (Instagram/Facebook/TikTok)
+  // usam esquema nativo whatsapp://send; WebViews internos, tablets e desktops usam https://wa.me direto.
+  var UA = navigator.userAgent || '';
+  var IS_IN_APP_WEBVIEW = /Instagram|FBAN|FBAV|FB_IAB|FBIOS|Line\/|TikTok|musical_ly|Snapchat|Pinterest/i.test(UA);
+  var IS_PHONE = /Android.*Mobile|iPhone|iPod/i.test(UA) && !IS_IN_APP_WEBVIEW;
 
   function isWa(a) {
     if (!a) return false;
