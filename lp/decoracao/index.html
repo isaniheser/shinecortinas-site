@@ -241,7 +241,10 @@ h2{font-size:clamp(28px,7.5vw,40px);margin-bottom:16px}
   }
   track('ViewContent', origem({}));
 
-  var celular = /Android.*Mobile|iPhone|iPod/i.test(navigator.userAgent || '');
+  var ua = navigator.userAgent || '';
+  var webview = /Instagram|FBAN|FBAV|FB_IAB|FBIOS|Line\/|TikTok|musical_ly|Snapchat|Pinterest/i.test(ua);
+  var celular = /Android.*Mobile|iPhone|iPod/i.test(ua) && !webview;
+  var webUrl = 'https://wa.me/' + NUM + '?text=' + encodeURIComponent(TEXTO);
   var appUrl = 'whatsapp://send?phone=' + NUM + '&text=' + encodeURIComponent(TEXTO);
   var registrado = false;
   var alt = document.getElementById('wa-alt');
@@ -254,6 +257,12 @@ h2{font-size:clamp(28px,7.5vw,40px);margin-bottom:16px}
     if (celular && ev.button === 0 && !ev.metaKey && !ev.ctrlKey) {
       ev.preventDefault();
       if (alt) alt.hidden = false;
+      var cancelado = false;
+      var cancelar = function () { cancelado = true; document.removeEventListener('visibilitychange', onVis); window.removeEventListener('pagehide', cancelar); };
+      var onVis = function () { if (document.hidden) cancelar(); };
+      document.addEventListener('visibilitychange', onVis);
+      window.addEventListener('pagehide', cancelar, { once: true });
+      setTimeout(function () { cancelar(); if (!cancelado && !document.hidden) location.href = webUrl; }, 1600);
       location.href = appUrl;
     }
   }, false);

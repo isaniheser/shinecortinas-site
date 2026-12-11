@@ -66,7 +66,7 @@ export default {
       label: 'Técnica de confecção',
       h2: 'O cordão espaçador (0,4, 0,5 e 0,8) e a técnica para aproximar as ondas',
       html: `<p>Dentro do trilho da cortina Wave corre uma fita com deslizantes ligados por um cordão, que a gente chama de <strong>cordão espaçador</strong>. É ele que segura a distância exata entre um carrinho e outro para a onda nunca desmanchar quando você abre ou fecha a cortina.</p>
-        <p>Esse cordão espaçador pode ser utilizado nas medidas de <strong>0,4, 0,5 e 0,8</strong>. E aqui na nossa oficina nós utilizamos uma técnica própria de montagem em que conseguimos <strong>reduzir o espaço entre as ondas</strong>. Com isso, a cortina não fica com aquelas ondas abertas e esgarçadas. As curvas ficam próximas, desenhadas e com caimento uniforme de ponta a ponta.</p>
+        <p>Esse cordão espaçador pode ser utilizado nas medidas de <strong>0,4, 0,5 e 0,8</strong>. E na Shine utilizamos uma técnica exclusiva de montagem em que conseguimos <strong>reduzir o espaço entre as ondas</strong>. Com isso, a cortina não fica com aquelas ondas abertas e esgarçadas. As curvas ficam próximas, desenhadas e com caimento uniforme de ponta a ponta.</p>
         <figure class="sl-ed-fig sl-ed-figure">
           <div class="sl-ed-figtop"><span class="sl-ed-eyebrow">Desenho 01</span><span>As proporções vistas de cima no trilho</span></div>
           <div class="sl-ed-cards">

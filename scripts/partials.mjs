@@ -2,12 +2,12 @@ import {auroraHeader,auroraMenu,auroraHead,AURORA_V} from './aurora-layout.mjs';
 // Blocos compartilhados do sistema visual "leve" (header, faixa, rodapé, barra fixa, scripts).
 // Usados por build-cidades.mjs e build-home.mjs. Alterar aqui muda todas as páginas geradas.
 
-export const WA = 'https://wa.me/5524993298763?text=Ol%C3%A1%2C%20eu%20vim%20do%20site%20da%20Shine%20e%20quero%20agendar%20uma%20consultoria%20gratuita%20em%20casa.';
-export const FONTS = 'https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap';
-export const CSS_V = '19';
-export const JS_V = '9';
-export const HOME_CSS_V = '10';
-export const HOME_JS_V = '12';
+export const WA = 'https://wa.me/5524993298763?text=Ol%C3%A1%2C%20vim%20do%20site%20da%20Shine%20e%20quero%20planejar%20um%20projeto%20sob%20medida.';
+export const FONTS = 'https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap';
+export const CSS_V = '20';
+export const JS_V = '10';
+export const HOME_CSS_V = '11';
+export const HOME_JS_V = '13';
 export const TODAY_BR = new Date().toLocaleDateString('en-CA', { timeZone: 'America/Sao_Paulo' });
 export const FOUNDED_YEAR = 2009;
 export const CURRENT_YEAR = new Date().getFullYear();
@@ -198,9 +198,9 @@ export function cleanHead(head, opts = {}) {
   head = head.replace(/\s*<link rel="stylesheet" href="\/assets\/shine-home-e\.css[^"]*">/g, '');
   head = head.replace(/href="\/assets\/blog-bainha\.css(?:\?v=[^"]*)?"/g, `href="/assets/blog-bainha.css?v=${CSS_V}"`);
   head = head.replace(/\s*<style>[\s\S]*?<\/style>/g, '');
-  head = head.replace(/<meta name="theme-color" content="[^"]*">/, '<meta name="theme-color" content="#08130F">');
+  head = head.replace(/<meta name="theme-color" content="[^"]*">/, '<meta name="theme-color" content="#0B120F">');
   if (!/<meta name="theme-color"/.test(head)) {
-    head = head.replace(/(<meta name="viewport"[^>]*>)/, () => `$1\n  <meta name="theme-color" content="#08130F">`).replace('$1', () => {
+    head = head.replace(/(<meta name="viewport"[^>]*>)/, () => `$1\n  <meta name="theme-color" content="#0B120F">`).replace('$1', () => {
       const vm = head.match(/<meta name="viewport"[^>]*>/);
       return vm ? vm[0] : '';
     });
@@ -291,44 +291,39 @@ export function cleanHead(head, opts = {}) {
 export function header(currentPath) { return auroraHeader(currentPath); }
 
 export function cityChip(cityName) {
-  const label = cityName ? `Atendendo em ${cityName}` : 'Atendemos todo o Sul Fluminense';
+  const label = cityName ? `Atendendo em ${cityName}` : 'Volta Redonda, Barra Mansa, Pinheiral e Sul Fluminense';
   return `
-  <div class="sl-citybar"><div class="sl-wrap" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px;"><span class="sl-chip" data-city-chip>
+  <div class="sl-citybar"><div class="sl-wrap" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:12px;"><span class="sl-chip" data-city-chip>
     <span data-city-label>${label}</span>
-    <button type="button" class="sl-chip__btn" popovertarget="city-pop">${cityName ? 'trocar' : 'minha cidade'}</button>
+    <button type="button" class="sl-chip__btn" popovertarget="city-pop">${cityName ? 'trocar cidade' : 'escolher cidade'}</button>
     <div id="city-pop" popover class="sl-citypop"><p>Escolha a sua cidade</p><div class="sl-citypop__list" data-city-list></div></div>
-  </span><button type="button" data-open-consultor class="sl-chip" style="cursor:pointer;font-family:var(--sans);background:linear-gradient(135deg,#DDBB6E 0%,#C9A252 55%,#B38A3B 100%);color:#08130F;font-weight:700;border-color:#C9A252;">✦ Simular Meu Ambiente</button></div></div>
+  </span></div></div>
 `;
 }
 
 export function strip() {
   return `
   <div class="sl-strip"><div class="sl-wrap sl-strip__in">
-    <span class="sl-strip__item"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><span data-years-text>${YEARS_ACTIVE} anos</span> no Sul Fluminense</span>
-    <span class="sl-strip__item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>Consultoria gratuita em casa</span>
-    <span class="sl-strip__item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="1" y="4" width="22" height="16" rx="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg>Parcele em até 12x</span>
-    <span class="sl-strip__item">${telIcon}Atendimento humano, sem robô</span>
+    <span class="sl-strip__item"><span data-years-text>${YEARS_ACTIVE} anos</span> vestindo ambientes</span>
+    <span class="sl-strip__item">Nota ${GOOGLE_RATING_PT} no Google (${GOOGLE_REVIEWS} avaliações)</span>
+    <span class="sl-strip__item">Medição a laser e equipe própria</span>
+    <span class="sl-strip__item">Comodidade em até 12x</span>
   </div></div>
 `;
 }
 
 export function proof(cityName) {
-  const sub = cityName ? `${cityName} e região. O consultor vai até a sua casa sem custo.` : 'Volta Redonda, Barra Mansa, Resende e mais 12 cidades. O consultor vai até a sua casa sem custo.';
+  const sub = cityName ? `${cityName} e região. Atendimento em domicílio com mostruário selecionado.` : 'Volta Redonda, Barra Mansa, Pinheiral e Sul Fluminense. Atendimento em domicílio com mostruário selecionado.';
   return `
     <section class="sl-section" id="prova"><div class="sl-wrap">
-      <p class="sl-kicker">Por que a gente pode falar sobre isso</p>
-      <h2 class="sl-h2">Somos referência em cortinas no Sul Fluminense</h2>
+      <p class="sl-kicker">Desde ${FOUNDED_YEAR}</p>
+      <h2 class="sl-h2">Referência em cortinas sob medida <em>no Sul Fluminense.</em></h2>
       <p class="sl-sub">${sub}</p>
       <div class="sl-stats" style="margin-top:28px">
-        <div class="sl-stat"><span class="sl-stat__n" data-since="${FOUNDED_YEAR}">${YEARS_ACTIVE}</span><div><h3>Anos medindo, confeccionando e instalando</h3><p>Desde ${FOUNDED_YEAR} no Sul Fluminense. Cortina sob medida é o que a gente faz, não uma linha a mais no catálogo.</p></div></div>
-        <div class="sl-stat"><span class="sl-stat__n">${GOOGLE_RATING_PT}</span><div><h3>Nota ${GOOGLE_RATING_PT} no Google, com ${GOOGLE_REVIEWS} avaliações</h3><p>Cliente satisfeito volta para o segundo ambiente e indica para o vizinho.</p></div></div>
-        <div class="sl-stat"><span class="sl-stat__n">9 mil</span><div><h3>Ambientes transformados na região</h3><p>Salas, quartos, escritórios e projetos corporativos, todos medidos e instalados pela nossa equipe.</p></div></div>
-        <div class="sl-stat"><span class="sl-stat__n">100%</span><div><h3>Equipe própria, do consultor ao instalador</h3><p>Medição, confecção e instalação são feitas pela nossa gente. Não terceirizamos a sua casa.</p></div></div>
-      </div>
-      <div class="sl-seals">
-        <img src="/selo-premio.avif" alt="Excelência em confecção sob medida ShineCortinas" width="56" height="56" loading="lazy" decoding="async">
-        <img src="/selo-diamante.avif" alt="Selo de qualidade ShineCortinas" width="56" height="56" loading="lazy" decoding="async">
-        <p>Confecção própria sob medida e acabamento de alfaiataria reconhecido em toda a região.</p>
+        <div class="sl-stat"><span class="sl-stat__n" data-since="${FOUNDED_YEAR}">${YEARS_ACTIVE}</span><div><h3>Anos vestindo ambientes sob medida</h3><p>Desde ${FOUNDED_YEAR} no Sul Fluminense. Projetos sob medida são o que fazemos todos os dias, não uma linha secundária.</p></div></div>
+        <div class="sl-stat"><span class="sl-stat__n">${GOOGLE_RATING_PT}</span><div><h3>Nota ${GOOGLE_RATING_PT} no Google, com ${GOOGLE_REVIEWS} avaliações</h3><p>Quem fecha com a Shine volta para o próximo ambiente e indica com tranquilidade.</p></div></div>
+        <div class="sl-stat"><span class="sl-stat__n">9 mil+</span><div><h3>Ambientes entregues na região</h3><p>Salas, suítes, varandas e projetos corporativos medidos a laser e instalados pela nossa equipe.</p></div></div>
+        <div class="sl-stat"><span class="sl-stat__n">100%</span><div><h3>Equipe própria de medição e instalação</h3><p>Do primeiro atendimento à instalação final, um único padrão e um único responsável pela sua casa.</p></div></div>
       </div>
     </div></section>
 `;
@@ -337,18 +332,18 @@ export function proof(cityName) {
 export function compare() {
   return `
     <section class="sl-section" id="comparativo"><div class="sl-wrap">
-      <div class="sl-center" style="margin-bottom:30px">
+      <div class="sl-center" style="margin-bottom:36px">
         <p class="sl-kicker sl-kicker--center">Antes de decidir</p>
-        <h2 class="sl-h2">O risco de comprar às cegas ou a <em>segurança do sob medida?</em></h2>
-        <p class="sl-sub" style="margin:0 auto">Na foto da internet toda cortina parece encorpada. A diferença aparece quando o pacote chega, a barra fica torta e a sala continua com eco.</p>
+        <h2 class="sl-h2">O risco de comprar às cegas ou o <em>rigor do sob medida?</em></h2>
+        <p class="sl-sub" style="margin:0 auto">Na fotografia da internet toda cortina parece encorpada. A diferença aparece quando o pacote chega, a barra fica torta e o tecido não conversa com a luz da sala.</p>
       </div>
       <div class="sl-compare">
         <div class="sl-compare__row sl-compare__head"><div>Às cegas pela internet</div><div>Sob medida com a Shine</div></div>
-        <div class="sl-compare__row"><div>Você mede sozinho na trena e assume o prejuízo se a barra arrastar ou faltar tecido</div><div>Medição a laser na sua casa: qualquer milímetro é responsabilidade 100% nossa</div></div>
-        <div class="sl-compare__row"><div>Escolhe pela tela: tecido fino que passa claridade e não corta o eco da sala</div><div>Você toca o tecido (&gt;170 g/m²) na luz real da sua janela e sente o conforto acústico na hora</div></div>
-        <div class="sl-compare__row"><div>Compra trilho frágil à parte, que agarra no meio do vão e entorta com o peso</div><div>Projeto completo com trilho suíço de alumínio ou tubo suíço que desliza em silêncio</div></div>
-        <div class="sl-compare__row"><div>Precisa chamar um estranho para entrar na sua casa e furar o gesso sem garantia</div><div>Equipe própria registrada: instalação limpa, com aspirador, vaporizador e hora marcada</div></div>
-        <div class="sl-compare__row"><div>Se encolher na lavagem ou o motor travar, você fica sem assistência local</div><div>Ateliê próprio desde ${FOUNDED_YEAR}, garantia de 1 ano (até 5 anos nos motores) e ajuste de bainha</div></div>
+        <div class="sl-compare__row"><div>Você mede sozinho na trena e assume o risco se a barra arrastar ou faltar tecido</div><div>Medição a laser na sua casa: cada milímetro é responsabilidade 100% nossa</div></div>
+        <div class="sl-compare__row"><div>Escolhe pela tela sem sentir a textura nem ver a passagem real de luz</div><div>Você sente cada trama na luz real da sua janela, junto ao sofá e ao piso</div></div>
+        <div class="sl-compare__row"><div>Compra trilho frágil à parte, que agarra no meio do vão e cede com o peso</div><div>Projeto completo com trilho suíço ou tubo suíço dimensionado para deslizar em silêncio</div></div>
+        <div class="sl-compare__row"><div>Precisa procurar um desconhecido para furar o gesso sem garantia</div><div>Equipe própria treinada: instalação limpa, com prumo, nível e hora marcada</div></div>
+        <div class="sl-compare__row"><div>Se precisar de assistência ou ajuste de bainha, fica sem suporte local</div><div>Atendimento local desde ${FOUNDED_YEAR}, garantia de 1 ano e até 5 anos nos projetos motorizados</div></div>
       </div>
     </div></section>
 `;
@@ -356,44 +351,63 @@ export function compare() {
 
 export function footer() {
   return `
-  <footer class="sl-footer"><div class="sl-wrap">
-    <div style="background:#08130F;color:#FAF6EE;border:1.5px solid rgba(201,162,82,0.45);border-radius:18px;padding:24px 20px;margin-bottom:32px;text-align:center;">
-      <p style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.16em;color:#DDBB6E;margin:0 0 6px;">✦ Ferramenta Interativa · Consultor do Isani</p>
-      <h3 style="font-family:var(--serif);font-size:clamp(21px,3vw,28px);color:#FAF6EE;margin:0 0 8px;font-weight:600;">Qual modelo o Isani indicaria para o <em>seu ambiente hoje?</em></h3>
-      <p style="font-size:13.5px;color:rgba(250,246,238,0.82);max-width:540px;margin:0 auto 16px;">Toque no seu cômodo (Sala, Quarto, Varanda, Cozinha ou Pé-Direito Duplo) e veja na hora a especificação técnica sem sair desta página.</p>
-      <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:10px;">
-        <button type="button" data-open-consultor style="cursor:pointer;font-family:var(--sans);border:0;display:inline-flex;align-items:center;justify-content:center;padding:13px 20px;border-radius:12px;background:linear-gradient(135deg,#DDBB6E 0%,#C9A252 55%,#B38A3B 100%);color:#08130F;font-weight:700;font-size:13px;">✦ Testar Consultor por Ambiente →</button>
-        <a href="/videos/" style="display:inline-flex;align-items:center;justify-content:center;padding:13px 18px;border-radius:12px;border:1px solid rgba(201,162,82,0.55);background:rgba(255,255,255,0.06);color:#FAF6EE;font-weight:600;font-size:13px;text-decoration:none;">▶ Assistir Obras em Vídeo →</a>
+  <footer class="a-footer">
+    <div class="a-wrap">
+      <div class="a-footer__top">
+        <span class="a-wordmark" style="color:var(--light);">ShineCortinas</span>
+        <span>Volta Redonda, RJ · Seg a Sex, 08h às 17h · <a href="${WA}" data-wa="footer" style="color:var(--bronze-light);">(24) 99329-8763</a></span>
+      </div>
+
+      <div class="a-footer__rows">
+        <div class="a-footer__row">
+          <h4>Soluções</h4>
+          <ul class="a-footer__inline">
+            <li><a href="/cortinas/">Cortinas Sob Medida</a></li>
+            <li><a href="/cortina-wave/">Cortina Wave</a></li>
+            <li><a href="/persianas/">Persianas</a></li>
+            <li><a href="/cortina-motorizada/">Motorizadas</a></li>
+            <li><a href="/blackout-e-forros/">Blackout e Forros</a></li>
+            <li><a href="/trilhos-e-acionamentos/">Trilhos</a></li>
+            <li><a href="/lavagem-de-cortinas/">Lavagem Vertical</a></li>
+          </ul>
+        </div>
+
+        <div class="a-footer__row">
+          <h4>Conteúdo</h4>
+          <ul class="a-footer__inline">
+            <li><a href="/sobre/">Sobre Isani</a></li>
+            <li><a href="/metodo/">Como Funciona</a></li>
+            <li><a href="/portfolio/">Portfólio</a></li>
+            <li><a href="/videos/">Vídeos de Obras</a></li>
+            <li><a href="/blog/">Blog Técnico</a></li>
+            <li><a href="/faq/">Dúvidas</a></li>
+            <li><a href="/politica-de-privacidade/">Privacidade</a></li>
+          </ul>
+        </div>
+
+        <div class="a-footer__row">
+          <h4>Região</h4>
+          <ul class="a-footer__inline">
+            <li><a href="/cidades/volta-redonda/">Volta Redonda</a></li>
+            <li><a href="/cidades/barra-mansa/">Barra Mansa</a></li>
+            <li><a href="/cidades/pinheiral/">Pinheiral</a></li>
+            <li><a href="/cidades-atendidas/">Todas as 15 cidades</a></li>
+            <li><a href="/contato/">Contato</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="a-footer__bottom">
+        <span>© <span data-current-year>${CURRENT_YEAR}</span> ShineCortinas</span>
+        <span>${GOOGLE_RATING_PT} ★ no Google (${GOOGLE_REVIEWS} avaliações) · Até 12x no cartão</span>
       </div>
     </div>
-    <div class="sl-footer__grid">
-      <div>
-        <a href="/" class="sl-logo" aria-label="ShineCortinas, início"><img src="/logo-shine.avif" alt="ShineCortinas" width="56" height="56" loading="lazy" decoding="async"></a>
-        <p style="margin-top:14px">Volta Redonda, RJ · Consultoria em domicílio<br>Atendemos todo o Sul Fluminense.<br>Sob medida para cada ambiente, desde ${FOUNDED_YEAR}.</p>
-      </div>
-      <div>
-        <h4>Fale conosco</h4>
-        <a class="sl-footer__phone" data-wa="conversar" href="${WA}">(24) 99329-8763</a>
-        <p style="margin-top:10px">Na visita você conhece o projeto, os tecidos e as condições, inclusive o parcelamento em até 12x.</p>
-      </div>
-      <div>
-        <h4>Soluções e guias</h4>
-        <p style="line-height:1.7"><a href="/cortinas/">Cortinas</a> · <a href="/cortina-wave/">Cortina Wave</a> · <a href="/persianas/">Persianas</a> · <a href="/cortina-motorizada/">Cortina Motorizada</a> · <a href="/blackout-e-forros/">Blackout e Forros</a> · <a href="/trilhos-e-acionamentos/">Trilhos e Acionamentos</a> · <a href="/lavagem-de-cortinas/">Lavagem de Cortinas</a> · <a href="/portfolio/">Portfólio</a> · <a href="/videos/">Vídeos</a> · <a href="/blog/">Blog</a> · <a href="/faq/">FAQ</a> · <a href="/cidades-atendidas/">Cidades Atendidas</a></p>
-        <h4 style="margin-top:16px">Cobertura regional</h4>
-        <p><a href="/cidades/volta-redonda/">Volta Redonda</a> · <a href="/cidades/resende/">Resende</a> · <a href="/cidades/barra-mansa/">Barra Mansa</a><br><a href="/cidades/penedo/">Penedo</a> · <a href="/cidades/itatiaia/">Itatiaia</a> · <a href="/cidades-atendidas/">15 cidades no Sul Fluminense</a></p>
-      </div>
-    </div>
-    <div class="sl-footer__bottom"><span>© <span data-current-year>${CURRENT_YEAR}</span> ShineCortinas · <a href="/politica-de-privacidade/" style="color:inherit;text-decoration:underline;">Política de Privacidade</a></span><span>Google ${GOOGLE_RATING_PT} ★★★★★ · ${GOOGLE_REVIEWS} avaliações</span></div>
-  </div></footer>
+  </footer>
 `;
 }
 
-// Botão flutuante de WhatsApp visível durante a rolagem em todas as páginas.
-export function waFloat() {
-  return `
-  <a class="sl-wa" data-wa="conversar" href="${WA}" target="_blank" rel="noopener noreferrer" aria-label="Falar no WhatsApp">${waIcon}</a>
-`;
-}
+// Botão flutuante verde removido para preservar o silêncio visual do padrão Atelier.
+export function waFloat() { return ''; }
 export function bar() { return ''; }
 
 export function tail() {

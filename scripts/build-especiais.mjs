@@ -262,8 +262,8 @@ const VIDEO_CONTEXT = {
         <p>Confira os guias técnicos sobre <a href="/blog/linho-para-cortinas/">como escolher linho para cortinas</a> e <a href="/blog/tipos-de-forro-para-cortina/">tipos de forro e redução térmica</a>.</p>
       </div>`,
   'ajuste-bainha-em-casa-alfaiataria': `<div class="sl-video-context">
-        <h2 class="sl-h2">Ateliê próprio no Sul Fluminense e guias de conservação</h2>
-        <p>Com ateliê próprio em <a href="/cidades/volta-redonda/"><strong>Volta Redonda</strong></a> e atendimento em <a href="/cidades/barra-mansa/">Barra Mansa</a>, <a href="/cidades/resende/">Resende</a> e <a href="/cidades/barra-do-pirai/">Barra do Piraí</a>, garantimos caimento milimétrico na instalação e no nosso serviço de <a href="/lavagem-de-cortinas/">lavagem de cortinas de tecido</a>.</p>
+        <h2 class="sl-h2">Atendimento no Sul Fluminense e guias de conservação</h2>
+        <p>Com base em <a href="/cidades/volta-redonda/"><strong>Volta Redonda</strong></a> e atendimento em <a href="/cidades/barra-mansa/">Barra Mansa</a>, <a href="/cidades/pinheiral/">Pinheiral</a>, <a href="/cidades/resende/">Resende</a> e região, garantimos caimento milimétrico na instalação e no nosso serviço de <a href="/lavagem-de-cortinas/">lavagem de cortinas de tecido</a>.</p>
         <p>Veja o guia completo de <a href="/blog/lavagem-de-cortinas-sob-medida/">lavagem de cortinas com secagem vertical e revisão de bainha</a> e <a href="/blog/qual-cortina-escolher-para-sala/">como escolher a cortina ideal para a sala</a>.</p>
       </div>`,
   'cortina-screen-motorizada-mangaratiba': `<div class="sl-video-context">
@@ -307,8 +307,8 @@ function sincronizaCss(file, src, sectionPath = '/blog/', crumbs, metaFix, conte
     body = body.replace(/\s*<div class="sl-video-context">[\s\S]*?<\/div>\s*(?=<div class="sl-cta-inline">)/, '');
     body = body.replace('<div class="sl-cta-inline">', `${contextHtml}\n      <div class="sl-cta-inline">`);
   }
-  body = body.replace(/<header class="(?:pv-header|sl-header|sa-header)"[\s\S]*?<\/header>(?:\s*<nav class="sl-nav-fallback"[\s\S]*?<\/nav>)*/, () => header(sectionPath).trim());
-  body = body.replace(/<footer class="sl-footer">[\s\S]*?<\/html>\s*$/, () => `${footer().trimStart()}${waFloat()}${bar('single')}${tail()}`);
+  body = body.replace(/<header class="(?:pv-header|sl-header|sa-header|a-header)"[\s\S]*?<\/header>(?:\s*<nav class="sl-nav-fallback"[\s\S]*?<\/nav>)*/, () => header(sectionPath).trim());
+  body = body.replace(/<footer class="(?:sl-footer|a-footer)">[\s\S]*?<\/html>\s*$/, () => `${footer().trimStart()}${waFloat()}${bar('single')}${tail()}`);
   writeFileSync(file, head + body);
 }
 

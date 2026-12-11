@@ -26,7 +26,7 @@ function cityFaqs(d) {
   if (LAUNDRY_SLUGS.has(d.slug) && !base.some((f) => /lavagem|lavar/i.test(f.q))) {
     base.push({
       q: `Vocês fazem lavagem de cortinas sob medida em ${d.city}?`,
-      a: `Sim. Em ${d.city}, nossa equipe própria faz a retirada e a reinstalação em domicílio exclusivamente para cortinas de tecido (não lavamos persianas). Realizamos lavagem e secagem vertical para manter os vincos e o DNA do tecido, revisão de rodízios e costuras e ajuste de bainha com garantia no nosso ateliê caso o tecido sofra retração.`,
+      a: `Sim. Em ${d.city}, nossa equipe própria faz a retirada e a reinstalação em domicílio exclusivamente para cortinas de tecido (não lavamos persianas). Realizamos lavagem e secagem vertical para manter os vincos e o DNA do tecido, revisão de rodízios e costuras e ajuste de bainha com garantia da Shine caso o tecido sofra retração.`,
     });
   }
   return base;

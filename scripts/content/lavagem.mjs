@@ -110,7 +110,7 @@ export default {
             </div>
             <div class="sl-ed-card">
               <h3>2. Trilhos e ajuste de bainha</h3>
-              <p>Olhamos os <strong>trilhos na sua casa</strong> e reforçamos a fixação se precisar. E se o tecido encolher na lavagem, <strong>nós fazemos o ajuste de bainha</strong> na nossa oficina para a cortina continuar na altura certa.</p>
+              <p>Olhamos os <strong>trilhos na sua casa</strong> e reforçamos a fixação se precisar. E se o tecido encolher na lavagem, <strong>nós fazemos o ajuste de bainha</strong> com garantia da Shine para a cortina continuar na altura certa.</p>
             </div>
           </div>
           <figcaption>Revisão completa de rodízios, costuras, fixação do trilho e altura da barra com a garantia da ShineCortinas.</figcaption>
@@ -146,7 +146,7 @@ export default {
       label: 'Dúvidas rápidas',
       h2: 'Perguntas frequentes sobre lavagem de cortinas',
       faq: true,
-      html: `<p>Tire as principais dúvidas sobre a retirada, a lavagem vertical e a revisão do nosso ateliê.</p>`,
+      html: `<p>Tire as principais dúvidas sobre a retirada, a lavagem vertical e a revisão técnica da Shine.</p>`,
     },
     {
       id: 'consultoria',

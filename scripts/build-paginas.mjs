@@ -78,7 +78,7 @@ ${b.items.map((i) => `        <div class="sl-card"><div class="sl-media"><img sr
         ${b.sub ? `<p class="sl-sub">${b.sub}</p>` : ''}
       </div>
       <figure class="sl-ed-fig sl-ed-figure" style="max-width:860px;margin:0 auto">
-        <div class="sl-ed-figtop"><span class="sl-ed-eyebrow">${b.figKicker || 'Esquema técnico Shine'}</span><span>${b.figRight || 'Padrão de oficina e instalação'}</span></div>
+        <div class="sl-ed-figtop"><span class="sl-ed-eyebrow">${b.figKicker || 'Esquema técnico Shine'}</span><span>${b.figRight || 'Padrão técnico de instalação'}</span></div>
         ${b.body || b.svg}
         ${b.cap ? `<figcaption>${b.cap}</figcaption>` : ''}
       </figure>

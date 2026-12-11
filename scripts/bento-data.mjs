@@ -12,7 +12,7 @@ export const BENTO_ITEMS = [
     srcset: '/hall-wave-volta-redonda-800.avif?v=2 800w, /hall-wave-volta-redonda.avif 1216w',
     alt: 'Obra real de Cortina Wave em pé-direito alto instalada em Volta Redonda RJ',
     pos: 'center 45%',
-    tag: '🟢 Obra Real · Volta Redonda',
+    tag: 'Obra Real · Volta Redonda',
     title: 'Pé-Direito Duplo · Wave',
     sub: '▶ Vídeo real · Ver ficha',
     initialClass: 'bento-pos-0'
@@ -23,7 +23,7 @@ export const BENTO_ITEMS = [
     img: '/poster-cortina-motorizada-wave-resende.avif',
     alt: 'Obra real de Cortina Wave motorizada instalada em Resende RJ',
     pos: 'center 50%',
-    tag: '🟢 Obra Real · Resende',
+    tag: 'Obra Real · Resende',
     title: 'Wave Motorizada · Resende',
     sub: '▶ Vídeo real · Ver ficha',
     initialClass: 'bento-pos-1'
@@ -34,7 +34,7 @@ export const BENTO_ITEMS = [
     img: '/madeira-sq.avif',
     alt: 'Obra real de Persiana Horizontal de Madeira 50 mm em Barra Mansa RJ',
     pos: 'center 50%',
-    tag: '🟢 Obra Real · Barra Mansa',
+    tag: 'Obra Real · Barra Mansa',
     title: 'Persiana Madeira 50 mm',
     sub: '▶ Vídeo real · Ver ficha',
     initialClass: 'bento-pos-2'
@@ -45,7 +45,7 @@ export const BENTO_ITEMS = [
     img: '/tela-solar-sq.avif',
     alt: 'Imagem de referência de Persiana Rolô Tela Solar corta-calor para varanda',
     pos: 'center 55%',
-    tag: '✦ Referência · Tela Solar',
+    tag: 'Referência · Tela Solar',
     title: 'Persiana Rolô · Tela Solar',
     sub: 'Corta-calor UV · Ver ficha',
     initialClass: 'bento-pos-3'
@@ -56,7 +56,7 @@ export const BENTO_ITEMS = [
     img: '/cortina-sob-medida.avif',
     alt: 'Imagem de referência de Cortina Prega Wave sob medida para sala',
     pos: 'center 65%',
-    tag: '✦ Referência · Wave',
+    tag: 'Referência · Wave',
     title: 'Cortina Wave · Sala',
     sub: 'Toque de linho · Ver ficha',
     initialClass: 'is-hidden'
@@ -67,7 +67,7 @@ export const BENTO_ITEMS = [
     img: '/blackouts-tecnicos.avif',
     alt: 'Imagem de referência de Cortina com Forro Blackout 100% para quarto e sala de TV',
     pos: 'center 55%',
-    tag: '✦ Referência · Blackout',
+    tag: 'Referência · Blackout',
     title: 'Blackout 100%',
     sub: 'Bloqueio de luz · Ver ficha',
     initialClass: 'is-hidden'
@@ -78,7 +78,7 @@ export const BENTO_ITEMS = [
     img: '/poster-cortina-cabana-chale-vassouras.avif',
     alt: 'Obra real de cortina sob medida em Chalé A-Frame em Vassouras RJ',
     pos: 'center 45%',
-    tag: '🟢 Obra Real · Vassouras',
+    tag: 'Obra Real · Vassouras',
     title: 'Chalé A-Frame · Vão Alto',
     sub: '▶ Vídeo real · Ver ficha',
     initialClass: 'is-hidden'
@@ -89,7 +89,7 @@ export const BENTO_ITEMS = [
     img: '/persiana-motorizada-sq.avif',
     alt: 'Imagem de referência de Persiana Horizontal de Alumínio 50 mm e 16 mm',
     pos: 'center 50%',
-    tag: '✦ Referência · Alumínio',
+    tag: 'Referência · Alumínio',
     title: 'Persiana de Alumínio 50 mm e 16 mm',
     sub: 'Fácil limpeza · Ver ficha',
     initialClass: 'is-hidden'
@@ -100,7 +100,7 @@ export const BENTO_ITEMS = [
     img: '/poster-cortina-wave-linho-barra-do-pirai.avif',
     alt: 'Obra real de Cortina Wave com toque de linho instalada em Barra do Piraí RJ',
     pos: 'center 50%',
-    tag: '🟢 Obra Real · Barra do Piraí',
+    tag: 'Obra Real · Barra do Piraí',
     title: 'Wave Toque de Linho',
     sub: '▶ Vídeo real · Ver ficha',
     initialClass: 'is-hidden'
@@ -111,7 +111,7 @@ export const BENTO_ITEMS = [
     img: '/poster-cortina-screen-motorizada-mangaratiba.avif',
     alt: 'Obra real de Persiana Rolô Screen motorizada em Mangaratiba RJ',
     pos: 'center 50%',
-    tag: '🟢 Obra Real · Mangaratiba',
+    tag: 'Obra Real · Mangaratiba',
     title: 'Rolô Screen Motorizada',
     sub: '▶ Vídeo real · Ver ficha',
     initialClass: 'is-hidden'
@@ -123,7 +123,7 @@ export const BENTO_ITEMS = [
     srcset: '/linha-puro-800.avif?v=2 760w, /linha-puro.avif 1696w',
     alt: 'Imagem de referência de Cortina Prega Fêmea, Prega Macho e Franzida em tecido toque de linho',
     pos: 'center 50%',
-    tag: '✦ Referência · Alfaiataria',
+    tag: 'Referência · Alfaiataria',
     title: 'Prega Fêmea, Macho e Franzida',
     sub: 'Costura própria · Ver ficha',
     initialClass: 'is-hidden'
@@ -134,7 +134,7 @@ export const BENTO_ITEMS = [
     img: '/automacao-sq.avif',
     alt: 'Imagem de referência de Cortina Motorizada com controle remoto e Alexa',
     pos: 'center 75%',
-    tag: '✦ Referência · Automação',
+    tag: 'Referência · Automação',
     title: 'Motorizada · Alexa e Controle',
     sub: 'Até 5 anos garantia · Ver ficha',
     initialClass: 'is-hidden'
@@ -145,7 +145,7 @@ export const BENTO_ITEMS = [
     img: '/poster-ajuste-bainha-em-casa-alfaiataria.avif',
     alt: 'Obra real mostrando ajuste de bainha a 1 cm do piso em Volta Redonda RJ',
     pos: 'center 50%',
-    tag: '🟢 Obra Real · Volta Redonda',
+    tag: 'Obra Real · Volta Redonda',
     title: 'Bainha a 1 cm do Piso',
     sub: '▶ Vídeo real · Ver ficha',
     initialClass: 'is-hidden'
@@ -156,7 +156,7 @@ export const BENTO_ITEMS = [
     img: '/lavagem-vertical-cortinas-800.avif',
     alt: 'Serviço de lavagem e secagem vertical de cortinas de tecido',
     pos: '50% 68%',
-    tag: '🟢 Serviço · 6 Cidades',
+    tag: 'Serviço · 6 Cidades',
     title: 'Lavagem de Cortinas de Tecido',
     sub: 'Retirada em casa · Ver ficha',
     initialClass: 'is-hidden'
@@ -167,7 +167,7 @@ export const BENTO_ITEMS = [
     img: '/blackout-sq.avif',
     alt: 'Imagem de referência de Persiana Romana e Double Vision sob medida',
     pos: 'center 50%',
-    tag: '✦ Referência · Romana & Double',
+    tag: 'Referência · Romana & Double',
     title: 'Romana & Double Vision',
     sub: 'Gomos estruturados · Ver ficha',
     initialClass: 'is-hidden'
@@ -179,7 +179,7 @@ export const BENTO_ITEMS = [
     srcset: '/hero-sala-800.avif 800w, /hero-sala-1200.avif 1200w, /hero-sala.avif 1920w',
     alt: 'Imagem de referência de Persiana Vertical e Cortina Painel para grandes vãos',
     pos: 'center 50%',
-    tag: '✦ Referência · Grandes Vãos',
+    tag: 'Referência · Grandes Vãos',
     title: 'Persiana Vertical & Painel',
     sub: 'Giro 180° e folhas largas · Ver ficha',
     initialClass: 'is-hidden'
@@ -202,8 +202,8 @@ export function renderBentoSection({ isPortfolioPage = false } = {}) {
 
           <div class="d-intent-bar">
             <div class="d-intent-filters" id="main-group-filters" role="group" aria-label="Filtrar projetos por categoria">
-              <button type="button" class="d-filter-btn is-active" id="filter-btn-all" data-group="all" onclick="selectMainGroup('all', this)">✦ Todos (${BENTO_ITEMS.length})</button>
-              <button type="button" class="d-filter-btn" id="filter-btn-insta" data-group="insta" onclick="selectMainGroup('insta', this)">🟢 Obras Reais (6)</button>
+              <button type="button" class="d-filter-btn is-active" id="filter-btn-all" data-group="all" onclick="selectMainGroup('all', this)">Todos (${BENTO_ITEMS.length})</button>
+              <button type="button" class="d-filter-btn" id="filter-btn-insta" data-group="insta" onclick="selectMainGroup('insta', this)">Obras Reais (6)</button>
               <button type="button" class="d-filter-btn" data-group="tecido" onclick="selectMainGroup('tecido', this)">Cortinas de Tecido ▾</button>
               <button type="button" class="d-filter-btn" data-group="estruturada" onclick="selectMainGroup('estruturada', this)">Rolô · Romana · Painel ▾</button>
               <button type="button" class="d-filter-btn" data-group="persiana" onclick="selectMainGroup('persiana', this)">Persianas ▾</button>
@@ -246,12 +246,12 @@ ${BENTO_ITEMS.map(
             <span class="d-bento-counter" id="bento-counter">Mostrando 4 de ${BENTO_ITEMS.length} projetos do acervo</span>
           </div>
 
-          <p class="d-portfolio-caption">Fotos identificadas com 🟢 retratam obras reais entregues pela nossa equipe no Sul Fluminense e sincronizadas com @shinecortinas. Fotos com ✦ são referências técnicas das soluções.</p>
+          <p class="d-portfolio-caption">Fotos identificadas com retratam obras reais entregues pela nossa equipe no Sul Fluminense e sincronizadas com @shinecortinas. Fotos com são referências técnicas das soluções.</p>
 
           <!-- BARRA DE ENVIO DA SELEÇÃO DE PROJETOS PARA O WHATSAPP (OCULTA QUANDO 0 SALVAS) -->
           <div class="d-selection-bar is-empty" id="selection-bar">
             <div class="d-selection-info">
-              <strong id="selection-title">📋 Sua pasta de referências (0 salvas)</strong>
+              <strong id="selection-title">Sua pasta de referências (0 salvas)</strong>
               <p id="selection-desc">Toque no ♡ nas fotos acima para salvar seus projetos preferidos e enviar pelo WhatsApp.</p>
             </div>
             <a id="selection-wa-btn" class="d-gold-btn" data-wa="favoritos" data-wa-custom="1" href="https://wa.me/5524993298763?text=Ol%C3%A1%21%20Estava%20navegando%20pelo%20portf%C3%B3lio%20da%20Shine%20e%20gostaria%20de%20agendar%20uma%20consultoria%20gratuita%20em%20casa." target="_blank" rel="noopener">
@@ -291,7 +291,7 @@ export function renderBentoModals({ includeArticleModal = false, includeMenuModa
         <button type="button" id="sheet-video-btn" style="display:none; position:absolute; left:12px; bottom:12px; background:rgba(8,19,15,0.92); color:#FAF6EE; border:1.5px solid #C9A252; border-radius:99px; padding:8px 14px; font-size:12px; font-weight:700; cursor:pointer;">▶ Assistir Vídeo Real</button>
       </div>
       <div class="d-sheet-content">
-        <div class="d-sheet-kicker" id="sheet-kicker">✦ Referência da Solução · Cortina Wave</div>
+        <div class="d-sheet-kicker" id="sheet-kicker">Referência da Solução · Cortina Wave</div>
         <h3 id="sheet-title">Sala vestida do teto ao piso com luz suave</h3>
         <div class="d-sheet-details">
           <div id="sheet-prob-row">
@@ -309,7 +309,7 @@ export function renderBentoModals({ includeArticleModal = false, includeMenuModa
             ♡ Salvar referência
           </button>
           <a class="d-gold-btn" id="sheet-wa-btn" data-wa="modal-acervo" data-wa-custom="1" style="padding: 14px 10px; font-size: 12.5px; border-radius: 14px;" href="https://wa.me/5524993298763?text=Ol%C3%A1%21%20Vi%20um%20projeto%20no%20acervo%20da%20Shine%20e%20quero%20or%C3%A7ar." target="_blank" rel="noopener">
-            💬 Orçar igual →
+            Orçar igual →
           </a>
         </div>
       </div>
@@ -331,7 +331,7 @@ export function renderBentoModals({ includeArticleModal = false, includeMenuModa
         <div class="d-sheet-details" id="art-body" style="font-size:13px; line-height:1.6;"></div>
         <a id="art-full-link" href="/blog/altura-ideal-da-cortina/" class="d-sheet-page-link">Abrir artigo completo no Blog ↗</a>
         <a class="d-gold-btn" id="art-wa-btn" data-wa="modal-blog" data-wa-custom="1" style="width:100%; font-size:12.5px; padding:14px 12px;" href="https://wa.me/5524993298763?text=Ol%C3%A1%21%20Estava%20lendo%20o%20guia%20t%C3%A9cnico%20no%20site%20da%20Shine%20e%20quero%20tirar%20uma%20d%C3%BAvida." target="_blank" rel="noopener">
-          💬 Tirar dúvida com o Isani no WhatsApp →
+          Tirar dúvida com o Isani no WhatsApp →
         </a>
       </div>
     </div>
@@ -436,7 +436,7 @@ export function renderBentoModals({ includeArticleModal = false, includeMenuModa
         </div>
 
         <a class="d-gold-btn" data-wa="menu-modal" data-wa-custom="1" style="width:100%; font-size:12.5px; padding:14px 12px;" href="https://wa.me/5524993298763?text=Ol%C3%A1%21%20Estava%20no%20menu%20do%20site%20da%20Shine%20e%20quero%20agendar%20uma%20consultoria%20gratuita." target="_blank" rel="noopener">
-          💬 Falar Direto no WhatsApp (24) 99329-8763 →
+          Falar Direto no WhatsApp (24) 99329-8763 →
         </a>
       </div>
     </div>
@@ -448,13 +448,13 @@ export function renderBentoModals({ includeArticleModal = false, includeMenuModa
   <div class="d-video-modal" id="video-modal" role="dialog" aria-modal="true" aria-labelledby="video-modal-title" onclick="if(event.target===this) closeVideoModal()">
     <div class="d-video-player">
       <div class="d-video-player__top">
-        <strong id="video-modal-title">📍 Obra Real ShineCortinas</strong>
+        <strong id="video-modal-title">Obra Real ShineCortinas</strong>
         <button type="button" class="d-video-close" onclick="closeVideoModal()">Fechar ✕</button>
       </div>
       <div class="d-video-player__box" id="video-modal-box"></div>
       <div class="d-video-player__foot">
         <a id="video-modal-wa" class="d-gold-btn" data-wa="modal-video" data-wa-custom="1" style="width: 100%; font-size: 12.5px;" href="https://wa.me/5524993298763?text=Ol%C3%A1%21%20Assistindo%20ao%20v%C3%ADdeo%20de%20obra%20real%20no%20site%20da%20Shine%2C%20quero%20um%20projeto%20igual%20na%20minha%20janela." target="_blank" rel="noopener">
-          💬 Quero um projeto igual na minha janela →
+          Quero um projeto igual na minha janela →
         </a>
         <a id="video-modal-page" href="/videos/" class="d-video-page-link">Ver ficha técnica completa deste vídeo ↗</a>
       </div>

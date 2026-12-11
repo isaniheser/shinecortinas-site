@@ -29,7 +29,7 @@ function fig(post, idx, kicker, h2, sub) {
     h2,
     sub,
     figKicker: spans[0] ? spans[0][1] : 'Esquema técnico Shine',
-    figRight: spans[1] ? spans[1][1] : 'Padrão de oficina e instalação',
+    figRight: spans[1] ? spans[1][1] : 'Padrão técnico de instalação',
     body,
     cap: cap ? cap[1] : '',
   };
@@ -75,7 +75,7 @@ export const PAGINAS = [
         'Por que a gramatura acima de 170 g/m² muda o caimento',
         'O peso por metro quadrado é o que faz a cortina assentar desde o primeiro dia e resistir melhor à incidência solar.'
       ),
-      { t: 'table', h2: 'Qual modelo de cortina combina com cada proposta', sub: 'Todos os seis modelos são confeccionados sob medida na nossa oficina.', head: ['Modelo de confecção', 'Desenho na janela', 'Onde mais indicamos'], rows: [
+      { t: 'table', h2: 'Qual modelo de cortina combina com cada proposta', sub: 'Todos os seis modelos são confeccionados sob medida no padrão Shine.', head: ['Modelo de confecção', 'Desenho na janela', 'Onde mais indicamos'], rows: [
         ['Cortina Wave', 'Ondas contínuas e uniformes no trilho (proporções 2:1, 2,5:1 ou 3:1)', 'Salas contemporâneas, pés-direitos duplos e grandes vãos'],
         ['Prega Fêmea', 'Dobras voltadas para dentro com frente limpa e alinhada', 'Salas elegantes e quartos com cortineiro mais enxuto'],
         ['Prega Macho', 'Gomos salientes voltados para a frente com bastante corpo', 'Salas amplas que pedem presença de tecido'],
@@ -244,7 +244,7 @@ export const PAGINAS = [
     description: 'Cortina Wave sob medida em Volta Redonda, Resende e Sul Fluminense. Proporções 2:1, 2,5:1 e 3:1, cordão espaçador 0,4 a 0,8 e cortineiro mínimo de 15x15 cm.',
     kicker: 'Cortina wave',
     h1: 'Cortina wave: a onda que fica <em>regular</em> do teto ao chão',
-    lead: 'Olhe para o topo da parede e veja curvas simétricas, profundas e encorpadas descendo do cortineiro até beijar o piso com a precisão de uma escultura têxtil, enquanto o tecido acima de 170 g/m² absorve o eco da sala e desliza em silêncio ao menor toque da sua mão. Na cortina Wave da Shine, as ondas não dependem da sorte: são guiadas por cordões espaçadores dentro do trilho e calculadas na nossa oficina nas proporções 2:1, 2,5:1 ou 3:1 para projetos em Volta Redonda, Resende, Barra Mansa, Penedo e todo o Sul Fluminense.',
+    lead: 'Olhe para o topo da parede e veja curvas simétricas, profundas e encorpadas descendo do cortineiro até beijar o piso com a precisão de uma escultura têxtil, enquanto o tecido acima de 170 g/m² absorve o eco da sala e desliza em silêncio ao menor toque da sua mão. Na cortina Wave da Shine, as ondas não dependem da sorte: são guiadas por cordões espaçadores dentro do trilho e calculadas sob medida nas proporções 2:1, 2,5:1 ou 3:1 para projetos em Volta Redonda, Resende, Barra Mansa, Penedo e todo o Sul Fluminense.',
     hero: '/cortina-sob-medida.avif',
     heroAlt: 'Cortina wave toque de linho com ondas regulares, projeto ShineCortinas',
     blocos: [
@@ -270,7 +270,7 @@ export const PAGINAS = [
         'O cortineiro 15x15 cm e o espaçamento entre cortina e forro',
         'Planejar a caixa do cortineiro com 15 cm de profundidade por 15 cm de altura garante que as ondas deslizem livres.'
       ),
-      { t: 'table', h2: 'Especificações técnicas da Cortina Wave Shine', sub: 'Parâmetros reais utilizados pela nossa oficina e equipe de instalação.', head: ['Item técnico', 'Opções que trabalhamos', 'Indicação prática do Isani'], rows: [
+      { t: 'table', h2: 'Especificações técnicas da Cortina Wave Shine', sub: 'Parâmetros reais utilizados pela nossa equipe de instalação.', head: ['Item técnico', 'Opções que trabalhamos', 'Indicação prática do Isani'], rows: [
         ['Proporção de tecido', '2:1, 2,5:1 e 3:1', 'Define o volume de pano (de 2 m a 3 m de tecido para cada 1 m de trilho)'],
         ['Cordão espaçador', '0,4, 0,5 e 0,8', 'Técnica exclusiva que reduz o espaço entre as ondas para não esgarçar'],
         ['Medida do cortineiro', 'Mínimo 15 x 15 cm', '15 cm de profundidade por 15 cm de altura para trabalhar com bastante espaço'],
@@ -505,7 +505,7 @@ export const PAGINAS = [
     description: 'Ambientes medidos, confeccionados e instalados pela equipe ShineCortinas no Sul Fluminense: cortina Wave, blackout, motorizada, tela solar e persiana 50 mm.',
     kicker: 'Projetos reais',
     h1: 'Por que estas salas parecem mais altas, silenciosas e <em>bem vestidas?</em>',
-    lead: 'Repare no encontro da barra com o piso, na profundidade regular das ondas e na forma como a luz entra macia sem ofuscar. Cada projeto abaixo foi medido a laser, confeccionado na nossa oficina sob a supervisão de Isani Oliveira e instalado pela equipe própria da Shine em mais de 9.000 ambientes entregues desde 2009 no Sul Fluminense.',
+    lead: 'Repare no encontro da barra com o piso, na profundidade regular das ondas e na forma como a luz entra macia sem ofuscar. Cada projeto abaixo foi medido a laser, projetado sob a supervisão de Isani Oliveira e instalado pela equipe própria da Shine em mais de 9.000 ambientes entregues desde 2009 no Sul Fluminense.',
     hero: '/hero-sala.avif',
     heroSrcset: '/hero-sala-800.avif 800w, /hero-sala-1200.avif 1200w, /hero-sala.avif 1920w',
     heroAlt: 'Sala com cortina sob medida instalada pela ShineCortinas',
@@ -614,7 +614,7 @@ export const PAGINAS = [
     faq: [
       ['Como funciona o serviço de lavagem de cortinas da Shine?', 'A equipe própria da Shine vai até a sua casa, retira as cortinas de tecido, leva para a nossa lavanderia especializada, faz a lavagem e a secagem na vertical mantendo os vincos e as dobras, passa, revisa deslizantes, costuras, trilhos e bainha, e entrega a cortina reinstalada no lugar.'],
       ['Por que vocês utilizam lavagem e secagem vertical?', 'Porque se você lavar e secar uma cortina sob medida de outra forma, batendo embolada em tambor, o tecido perde o DNA dele e perde o caimento. Na lavagem e secagem vertical nós preservamos os vincos e as ondas originais da cortina sem danificar a fibra.'],
-      ['Vocês dão garantia de ajuste se a cortina encolher?', 'Sim. Tem tecido que encolhe na lavagem. Por termos ateliê próprio de costura, se a sua cortina precisar de ajuste de bainha após a lavagem, nós fazemos esse ajuste com garantia total, o que nenhuma lavanderia comum faz.'],
+      ['Vocês dão garantia de ajuste se a cortina encolher?', 'Sim. Tem tecido que encolhe na lavagem. Por termos especialistas sob medida de costura, se a sua cortina precisar de ajuste de bainha após a lavagem, nós fazemos esse ajuste com garantia total, o que nenhuma lavanderia comum faz.'],
       ['O que vocês revisam na cortina e no trilho?', 'Durante o serviço analisamos se tem algum deslizante solto e recolocamos, ajustamos se tiver alguma costura solta, conferimos e reforçamos os trilhos na sua casa se precisar e fazemos ajuste de bainha quando necessário.'],
       ['Vocês lavam persiana Rolô, Romana ou Double Vision?', 'Não. Nosso serviço de lavanderia atende exclusivamente cortinas de tecido (de pano). Não mexemos com lavagem de persiana Romana, Rolô, Double Vision, Vertical ou Horizontal.'],
       ['Em quais cidades vocês atendem a lavagem de cortinas?', 'No momento atendemos o serviço de lavagem de cortinas em 6 cidades do Sul Fluminense: Volta Redonda, Barra Mansa, Resende, Barra do Piraí, Piraí e Pinheiral.'],
