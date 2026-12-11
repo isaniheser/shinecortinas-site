@@ -66,33 +66,39 @@
 
     var MODES = {
       voil: {
-        pct: 82,
-        opacity: 0.32,
+        pct: 86,
         text: '<strong>Toque de Linho + Forro Translúcido:</strong> trama leve de caimento fluido que suaviza a luz direta, preserva a claridade natural da sala e garante privacidade durante o dia.'
       },
       semi: {
-        pct: 46,
-        opacity: 0.62,
+        pct: 48,
         text: '<strong>Semi Blackout 70%:</strong> cria penumbra acolhedora para salas de estar e leitura, suavizando o brilho intenso sem escurecer completamente o ambiente.'
       },
       total: {
-        pct: 12,
-        opacity: 0.88,
-        text: '<strong>Blackout 100%:</strong> bloqueio total da passagem de luz pelo tecido mesmo em branco ou areia, com redução térmica medida de 5 a 6 °C para suítes e salas de TV.'
+        pct: 0,
+        text: '<strong>Blackout 100%:</strong> escuro absoluto (breu real) com bloqueio total da passagem de luz pelo material mesmo em tons claros e redução térmica medida de 5 a 6 °C.'
       }
     };
 
-    function applySplit(pct) {
+    function applySplit(pct, animate) {
       if (!stage) return;
-      var clamped = Math.max(4, Math.min(96, pct));
+      var clamped = Math.max(0, Math.min(100, pct));
+      stage.classList.toggle('is-animating', Boolean(animate));
       stage.style.setProperty('--split', clamped + '%');
-      // Quanto menor o split (mais cortina fechada da direita para esquerda), mais escuro o ambiente
-      var closedRatio = (100 - clamped) / 100;
-      var alpha = (0.24 + closedRatio * 0.68).toFixed(2);
-      if (shade) shade.style.background = 'rgba(6, 11, 9, ' + alpha + ')';
-      stage.style.setProperty('--glow', (1 - closedRatio * 0.7).toFixed(2));
 
-      var activeKey = closedRatio < 0.34 ? 'voil' : closedRatio < 0.68 ? 'semi' : 'total';
+      // Quanto mais para a esquerda (0% = totalmente fechado), mais escuro até breu total (1.00)
+      var closedRatio = (100 - clamped) / 100;
+      var alpha;
+      if (closedRatio >= 0.88) {
+        alpha = 0.995; // breu total 100%
+      } else if (closedRatio >= 0.40) {
+        alpha = 0.62 + ((closedRatio - 0.40) / 0.48) * 0.375;
+      } else {
+        alpha = 0.16 + (closedRatio / 0.40) * 0.46;
+      }
+      if (shade) shade.style.background = 'rgba(2, 4, 3, ' + alpha.toFixed(3) + ')';
+      stage.style.setProperty('--glow', Math.max(0, 1 - closedRatio * 1.15).toFixed(2));
+
+      var activeKey = closedRatio < 0.34 ? 'voil' : closedRatio < 0.78 ? 'semi' : 'total';
       modeBtns.forEach(function (b) {
         b.classList.toggle('is-active', b.getAttribute('data-light-mode') === activeKey);
       });
@@ -102,15 +108,16 @@
     }
 
     if (stage) {
-      applySplit(52);
+      applySplit(50, false);
       var dragging = false;
       function updateFromClientX(clientX) {
         var rect = stage.getBoundingClientRect();
         var pct = ((clientX - rect.left) / rect.width) * 100;
-        applySplit(pct);
+        applySplit(pct, false);
       }
       stage.addEventListener('pointerdown', function (ev) {
         dragging = true;
+        stage.classList.remove('is-animating');
         try { stage.setPointerCapture(ev.pointerId); } catch (e) {}
         updateFromClientX(ev.clientX);
       });
@@ -130,7 +137,7 @@
         btn.addEventListener('click', function () {
           var key = btn.getAttribute('data-light-mode');
           if (!MODES[key]) return;
-          applySplit(MODES[key].pct);
+          applySplit(MODES[key].pct, true);
           track('shine_estudo_luz', { modo: key });
         });
       });
