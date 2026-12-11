@@ -68,7 +68,7 @@
       voil: {
         pct: 82,
         opacity: 0.32,
-        text: '<strong>Toque de Linho + Forro Translúcido:</strong> tecido selecionado de caimento fluido que filtra a luz direta, preserva a claridade natural da sala e traz privacidade diurna.'
+        text: '<strong>Toque de Linho + Forro Translúcido:</strong> trama leve de caimento fluido que suaviza a luz direta, preserva a claridade natural da sala e garante privacidade durante o dia.'
       },
       semi: {
         pct: 46,
