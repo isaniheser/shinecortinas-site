@@ -674,7 +674,7 @@ ${JSON.stringify(SCHEMA, null, 2)}
     </div>
   </div>
 
-  <script data-cfasync="false" src="/assets/shine-atelier.js?v=4" defer></script>
+  <script data-cfasync="false" src="/assets/shine-atelier.js?v=5" defer></script>
   <script data-cfasync="false" src="/assets/shine-wa.js?v=${JS_V}" defer></script>
   <script type="speculationrules">
   {"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/lp/*"}},{"not":{"href_matches":"/app/*"}}]},"eagerness":"moderate"}]}

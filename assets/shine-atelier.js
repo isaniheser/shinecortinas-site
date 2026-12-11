@@ -210,7 +210,8 @@
         var msg = btn.getAttribute('data-video-wa') || 'Olá! Assisti ao vídeo de uma obra da Shine e quero planejar meu projeto sob medida.';
         if (cinemaTitle) cinemaTitle.textContent = title;
         if (cinemaFrame) {
-          cinemaFrame.innerHTML = '<iframe src="https://iframe.videodelivery.net/' + encodeURIComponent(vid) + '?autoplay=true&preload=true" allow="accelerometer; gyroscope; autoplay; encrypted-media; picture-in-picture;" allowfullscreen title="' + title.replace(/"/g, '&quot;') + '"></iframe>';
+          var cleanId = String(vid || '').replace(/[^a-zA-Z0-9_-]/g, '');
+          cinemaFrame.innerHTML = '<iframe src="https://customer-zheg6rb9ddhx9h8y.cloudflarestream.com/' + cleanId + '/iframe?autoplay=true&muted=false&preload=true" allow="accelerometer; gyroscope; autoplay; encrypted-media; picture-in-picture;" allowfullscreen title="' + title.replace(/"/g, '&quot;') + '"></iframe>';
         }
         if (cinemaWa) {
           cinemaWa.href = waHref(msg);
