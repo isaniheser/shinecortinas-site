@@ -68,7 +68,7 @@
       voil: {
         pct: 82,
         opacity: 0.32,
-        text: '<strong>Toque de Linho + Forro Translúcido:</strong> tecido encorpado acima de 170 g/m² que filtra a luz direta, preserva a claridade natural da sala e traz privacidade diurna.'
+        text: '<strong>Toque de Linho + Forro Translúcido:</strong> tecido selecionado de caimento fluido que filtra a luz direta, preserva a claridade natural da sala e traz privacidade diurna.'
       },
       semi: {
         pct: 46,
